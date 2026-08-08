@@ -1,0 +1,1078 @@
+2026-06-17T17:04:52: ◇ injected env (14) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-17T17:04:52: ◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+2026-06-17T17:04:52: ◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+2026-06-17T17:04:52: ◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+2026-06-17T17:04:52: ===========================================
+2026-06-17T17:04:52:    DBGuard — Collector Service v2
+2026-06-17T17:04:52: ===========================================
+2026-06-17T17:04:52: Poll interval : 10s
+2026-06-17T17:04:52: Processor URL : http://localhost:4000/ingest
+2026-06-17T17:04:52: Buffer file   : /opt/dbguard/event_buffer.jsonl
+2026-06-17T17:04:52: Collection    : Full-DB (Option B) — all schemas
+2026-06-17T17:04:52: ===========================================
+2026-06-17T17:04:52: 
+2026-06-17T17:04:52: 
+2026-06-17T17:04:52: [Poll] ── Cycle start: 2026-06-17T11:34:52.508Z ──
+2026-06-17T17:04:52: [AuditFetcher] Polling for events from 2026-06-17T10:30:00.000Z to now--> 2026-06-17T11:34:52.579Z...
+2026-06-17T17:04:55: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:30:00.000Z → 2026-06-17T10:35:23.059Z
+2026-06-17T17:04:55: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:04:55: [Enrichment] undoMap keys: []
+2026-06-17T17:04:55: [Enrichment] Expected keys: []
+2026-06-17T17:04:55: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:05:00: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:05:00: [Poll] Send result: SUCCESS
+2026-06-17T17:05:00: [AuditFetcher] Saved last poll time: 2026-06-17T10:35:23.059Z
+2026-06-17T17:05:00: [Poll] Poll time advanced to 2026-06-17T10:35:23.059Z
+2026-06-17T17:05:10: 
+2026-06-17T17:05:10: [Poll] ── Cycle start: 2026-06-17T11:35:10.583Z ──
+2026-06-17T17:05:10: [AuditFetcher] Polling for events from 2026-06-17T10:35:23.059Z to now--> 2026-06-17T11:35:10.608Z...
+2026-06-17T17:05:13: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:35:23.059Z → 2026-06-17T10:40:53.053Z
+2026-06-17T17:05:13: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:05:13: [Enrichment] undoMap keys: []
+2026-06-17T17:05:13: [Enrichment] Expected keys: []
+2026-06-17T17:05:13: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:05:20: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:05:30: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:05:31: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:05:31: [Poll] Send result: SUCCESS
+2026-06-17T17:05:31: [AuditFetcher] Saved last poll time: 2026-06-17T10:40:53.053Z
+2026-06-17T17:05:31: [Poll] Poll time advanced to 2026-06-17T10:40:53.053Z
+2026-06-17T17:05:40: 
+2026-06-17T17:05:40: [Poll] ── Cycle start: 2026-06-17T11:35:40.582Z ──
+2026-06-17T17:05:40: [AuditFetcher] Polling for events from 2026-06-17T10:40:53.053Z to now--> 2026-06-17T11:35:40.605Z...
+2026-06-17T17:05:43: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:40:53.053Z → 2026-06-17T10:46:08.054Z
+2026-06-17T17:05:43: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:05:43: [Enrichment] undoMap keys: []
+2026-06-17T17:05:43: [Enrichment] Expected keys: []
+2026-06-17T17:05:43: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:05:50: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:06:00: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:06:02: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:06:02: [Poll] Send result: SUCCESS
+2026-06-17T17:06:02: [AuditFetcher] Saved last poll time: 2026-06-17T10:46:08.054Z
+2026-06-17T17:06:02: [Poll] Poll time advanced to 2026-06-17T10:46:08.054Z
+2026-06-17T17:06:10: 
+2026-06-17T17:06:10: [Poll] ── Cycle start: 2026-06-17T11:36:10.584Z ──
+2026-06-17T17:06:10: [AuditFetcher] Polling for events from 2026-06-17T10:46:08.054Z to now--> 2026-06-17T11:36:10.609Z...
+2026-06-17T17:06:13: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:46:08.054Z → 2026-06-17T10:51:38.048Z
+2026-06-17T17:06:13: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:06:13: [Enrichment] undoMap keys: []
+2026-06-17T17:06:13: [Enrichment] Expected keys: []
+2026-06-17T17:06:13: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:06:20: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:06:30: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:06:31: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:06:31: [Poll] Send result: SUCCESS
+2026-06-17T17:06:31: [AuditFetcher] Saved last poll time: 2026-06-17T10:51:38.048Z
+2026-06-17T17:06:31: [Poll] Poll time advanced to 2026-06-17T10:51:38.048Z
+2026-06-17T17:06:40: 
+2026-06-17T17:06:40: [Poll] ── Cycle start: 2026-06-17T11:36:40.585Z ──
+2026-06-17T17:06:40: [AuditFetcher] Polling for events from 2026-06-17T10:51:38.048Z to now--> 2026-06-17T11:36:40.609Z...
+2026-06-17T17:06:43: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:51:38.048Z → 2026-06-17T10:56:53.054Z
+2026-06-17T17:06:43: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:06:43: [Enrichment] undoMap keys: []
+2026-06-17T17:06:43: [Enrichment] Expected keys: []
+2026-06-17T17:06:43: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:06:50: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:07:00: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:07:01: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:07:01: [Poll] Send result: SUCCESS
+2026-06-17T17:07:01: [AuditFetcher] Saved last poll time: 2026-06-17T10:56:53.054Z
+2026-06-17T17:07:01: [Poll] Poll time advanced to 2026-06-17T10:56:53.054Z
+2026-06-17T17:07:10: 
+2026-06-17T17:07:10: [Poll] ── Cycle start: 2026-06-17T11:37:10.586Z ──
+2026-06-17T17:07:10: [AuditFetcher] Polling for events from 2026-06-17T10:56:53.054Z to now--> 2026-06-17T11:37:10.610Z...
+2026-06-17T17:07:13: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T10:56:53.054Z → 2026-06-17T11:02:23.056Z
+2026-06-17T17:07:13: [LogMiner] UNDO enrichment requested for 3 event(s).
+2026-06-17T17:07:13: [LogMiner] Overall SCN range needed: 12435926 → 12436932
+2026-06-17T17:07:13: [LogMiner] Current DB SCN: 12460525
+2026-06-17T17:07:13: [LogMiner] V$ARCHIVED_LOG returned 1 log file(s) covering this range.
+2026-06-17T17:07:13: [LogMiner] Grouped into 1 date batch(es): [ '2026_06_17' ]
+2026-06-17T17:07:13: 
+2026-06-17T17:07:13: [LogMiner] ── Processing batch: 2026_06_17 (1 log file(s)) ──
+2026-06-17T17:07:13: [LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc
+2026-06-17T17:07:13: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T17:07:13: [LogMiner] Downloaded 0 file(s) from OCI for this batch.
+2026-06-17T17:07:13: [LogMiner] Starting session for batch: 2026_06_17
+2026-06-17T17:07:13: [LogMiner] SCN range: 12385660 → 12456427
+2026-06-17T17:07:13: [LogMiner] Log files (1): [
+2026-06-17T17:07:13:   '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc'
+2026-06-17T17:07:13: ]
+2026-06-17T17:07:13: [LogMiner] Adding log file [1/1]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc
+2026-06-17T17:07:13: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T17:07:13: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T17:07:17: [LogMiner] Batch 2026_06_17: found 12 UNDO record(s).
+2026-06-17T17:07:17: [LogMiner] Session ended for batch: 2026_06_17
+2026-06-17T17:07:17: [LogMiner] Running total UNDO records: 0
+2026-06-17T17:07:17: 
+2026-06-17T17:07:17: [LogMiner] UNDO enrichment complete. Total records: 0
+2026-06-17T17:07:17: [Enrichment] undoMap keys: []
+2026-06-17T17:07:17: [Enrichment] Expected keys: [
+2026-06-17T17:07:17:   'SYSTEM|LOGMNR_GT_TAB_INCLUDE$|12436426',
+2026-06-17T17:07:17:   'SYSTEM|LOGMNR_GT_USER_INCLUDE$|12436429',
+2026-06-17T17:07:17:   'SYSTEM|LOGMNR_GT_XID_INCLUDE$|12436432'
+2026-06-17T17:07:17: ]
+2026-06-17T17:07:17: [Sanitize] WARNING: DELETE event without SQL_UNDO — entry_id: 28, table: LOGMNR_GT_TAB_INCLUDE$, scn: 12436426
+2026-06-17T17:07:17: [Sanitize] WARNING: DELETE event without SQL_UNDO — entry_id: 29, table: LOGMNR_GT_USER_INCLUDE$, scn: 12436429
+2026-06-17T17:07:17: [Sanitize] WARNING: DELETE event without SQL_UNDO — entry_id: 30, table: LOGMNR_GT_XID_INCLUDE$, scn: 12436432
+2026-06-17T17:07:17: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:07:20: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:07:30: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:07:35: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:07:35: [Poll] Send result: SUCCESS
+2026-06-17T17:07:35: [AuditFetcher] Saved last poll time: 2026-06-17T11:02:23.056Z
+2026-06-17T17:07:35: [Poll] Poll time advanced to 2026-06-17T11:02:23.056Z
+2026-06-17T17:07:40: 
+2026-06-17T17:07:40: [Poll] ── Cycle start: 2026-06-17T11:37:40.586Z ──
+2026-06-17T17:07:40: [AuditFetcher] Polling for events from 2026-06-17T11:02:23.056Z to now--> 2026-06-17T11:37:40.608Z...
+2026-06-17T17:07:43: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T11:02:23.056Z → 2026-06-17T11:07:53.043Z
+2026-06-17T17:07:43: [LogMiner] UNDO enrichment requested for 2 event(s).
+2026-06-17T17:07:43: [LogMiner] Overall SCN range needed: 12446132 → 12447171
+2026-06-17T17:07:43: [LogMiner] Current DB SCN: 12460687
+2026-06-17T17:07:43: [LogMiner] V$ARCHIVED_LOG returned 1 log file(s) covering this range.
+2026-06-17T17:07:43: [LogMiner] Grouped into 1 date batch(es): [ '2026_06_17' ]
+2026-06-17T17:07:43: 
+2026-06-17T17:07:43: [LogMiner] ── Processing batch: 2026_06_17 (1 log file(s)) ──
+2026-06-17T17:07:43: [LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc
+2026-06-17T17:07:43: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T17:07:43: [LogMiner] Downloaded 0 file(s) from OCI for this batch.
+2026-06-17T17:07:43: [LogMiner] Starting session for batch: 2026_06_17
+2026-06-17T17:07:43: [LogMiner] SCN range: 12385660 → 12456427
+2026-06-17T17:07:43: [LogMiner] Log files (1): [
+2026-06-17T17:07:43:   '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc'
+2026-06-17T17:07:43: ]
+2026-06-17T17:07:43: [LogMiner] Adding log file [1/1]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_187_o350tzd1_.arc
+2026-06-17T17:07:43: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T17:07:43: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T17:07:47: [LogMiner] Batch 2026_06_17: found 12 UNDO record(s).
+2026-06-17T17:07:47: [LogMiner] Session ended for batch: 2026_06_17
+2026-06-17T17:07:47: [LogMiner] Running total UNDO records: 0
+2026-06-17T17:07:47: 
+2026-06-17T17:07:47: [LogMiner] UNDO enrichment complete. Total records: 0
+2026-06-17T17:07:47: [Enrichment] undoMap keys: []
+2026-06-17T17:07:47: [Enrichment] Expected keys: [
+2026-06-17T17:07:47:   'APPUSER|EMPRECORDS_15JUNE|12446632',
+2026-06-17T17:07:47:   'APPUSER|EMPRECORDS_15JUNE|12446671'
+2026-06-17T17:07:47: ]
+2026-06-17T17:07:47: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 2, table: EMPRECORDS_15JUNE, scn: 12446632
+2026-06-17T17:07:47: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 3, table: EMPRECORDS_15JUNE, scn: 12446671
+2026-06-17T17:07:47: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:07:50: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:08:00: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:08:04: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:08:04: [Poll] Send result: SUCCESS
+2026-06-17T17:08:04: [AuditFetcher] Saved last poll time: 2026-06-17T11:07:53.043Z
+2026-06-17T17:08:04: [Poll] Poll time advanced to 2026-06-17T11:07:53.043Z
+2026-06-17T17:08:10: 
+2026-06-17T17:08:10: [Poll] ── Cycle start: 2026-06-17T11:38:10.587Z ──
+2026-06-17T17:08:10: [AuditFetcher] Polling for events from 2026-06-17T11:07:53.043Z to now--> 2026-06-17T11:38:10.610Z...
+2026-06-17T17:08:13: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T11:07:53.043Z → 2026-06-17T11:13:08.058Z
+2026-06-17T17:08:13: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:08:13: [Enrichment] undoMap keys: []
+2026-06-17T17:08:13: [Enrichment] Expected keys: []
+2026-06-17T17:08:13: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:08:20: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:08:30: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:08:31: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:08:31: [Poll] Send result: SUCCESS
+2026-06-17T17:08:31: [AuditFetcher] Saved last poll time: 2026-06-17T11:13:08.058Z
+2026-06-17T17:08:31: [Poll] Poll time advanced to 2026-06-17T11:13:08.058Z
+2026-06-17T17:08:40: 
+2026-06-17T17:08:40: [Poll] ── Cycle start: 2026-06-17T11:38:40.589Z ──
+2026-06-17T17:08:40: [AuditFetcher] Polling for events from 2026-06-17T11:13:08.058Z to now--> 2026-06-17T11:38:40.613Z...
+2026-06-17T17:08:43: [AuditFetcher] Fetched 17 event(s). Range: 2026-06-17T11:13:08.058Z → 2026-06-17T11:13:23.046Z
+2026-06-17T17:08:43: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:08:43: [Enrichment] undoMap keys: []
+2026-06-17T17:08:43: [Enrichment] Expected keys: []
+2026-06-17T17:08:43: [Poll] Total to send: 17 (fresh: 17, buffered: 0)
+2026-06-17T17:08:46: [Sender] Sent 17 event(s). Processor status: 200
+2026-06-17T17:08:46: [Poll] Send result: SUCCESS
+2026-06-17T17:08:46: [AuditFetcher] Saved last poll time: 2026-06-17T11:13:23.046Z
+2026-06-17T17:08:46: [Poll] Poll time advanced to 2026-06-17T11:13:23.046Z
+2026-06-17T17:08:50: 
+2026-06-17T17:08:50: [Poll] ── Cycle start: 2026-06-17T11:38:50.589Z ──
+2026-06-17T17:08:50: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:38:50.611Z...
+2026-06-17T17:08:53: [AuditFetcher] No new audit events.
+2026-06-17T17:08:53: [Poll] No events this cycle.
+2026-06-17T17:09:00: 
+2026-06-17T17:09:00: [Poll] ── Cycle start: 2026-06-17T11:39:00.589Z ──
+2026-06-17T17:09:00: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:00.612Z...
+2026-06-17T17:09:03: [AuditFetcher] No new audit events.
+2026-06-17T17:09:03: [Poll] No events this cycle.
+2026-06-17T17:09:10: 
+2026-06-17T17:09:10: [Poll] ── Cycle start: 2026-06-17T11:39:10.588Z ──
+2026-06-17T17:09:10: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:10.610Z...
+2026-06-17T17:09:13: [AuditFetcher] No new audit events.
+2026-06-17T17:09:13: [Poll] No events this cycle.
+2026-06-17T17:09:20: 
+2026-06-17T17:09:20: [Poll] ── Cycle start: 2026-06-17T11:39:20.588Z ──
+2026-06-17T17:09:20: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:20.612Z...
+2026-06-17T17:09:23: [AuditFetcher] No new audit events.
+2026-06-17T17:09:23: [Poll] No events this cycle.
+2026-06-17T17:09:30: 
+2026-06-17T17:09:30: [Poll] ── Cycle start: 2026-06-17T11:39:30.588Z ──
+2026-06-17T17:09:30: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:30.610Z...
+2026-06-17T17:09:33: [AuditFetcher] No new audit events.
+2026-06-17T17:09:33: [Poll] No events this cycle.
+2026-06-17T17:09:40: 
+2026-06-17T17:09:40: [Poll] ── Cycle start: 2026-06-17T11:39:40.588Z ──
+2026-06-17T17:09:40: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:40.610Z...
+2026-06-17T17:09:43: [AuditFetcher] No new audit events.
+2026-06-17T17:09:43: [Poll] No events this cycle.
+2026-06-17T17:09:50: 
+2026-06-17T17:09:50: [Poll] ── Cycle start: 2026-06-17T11:39:50.589Z ──
+2026-06-17T17:09:50: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:39:50.611Z...
+2026-06-17T17:09:53: [AuditFetcher] No new audit events.
+2026-06-17T17:09:53: [Poll] No events this cycle.
+2026-06-17T17:10:00: 
+2026-06-17T17:10:00: [Poll] ── Cycle start: 2026-06-17T11:40:00.588Z ──
+2026-06-17T17:10:00: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:00.614Z...
+2026-06-17T17:10:03: [AuditFetcher] No new audit events.
+2026-06-17T17:10:03: [Poll] No events this cycle.
+2026-06-17T17:10:10: 
+2026-06-17T17:10:10: [Poll] ── Cycle start: 2026-06-17T11:40:10.588Z ──
+2026-06-17T17:10:10: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:10.612Z...
+2026-06-17T17:10:13: [AuditFetcher] No new audit events.
+2026-06-17T17:10:13: [Poll] No events this cycle.
+2026-06-17T17:10:20: 
+2026-06-17T17:10:20: [Poll] ── Cycle start: 2026-06-17T11:40:20.588Z ──
+2026-06-17T17:10:20: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:20.611Z...
+2026-06-17T17:10:23: [AuditFetcher] No new audit events.
+2026-06-17T17:10:23: [Poll] No events this cycle.
+2026-06-17T17:10:30: 
+2026-06-17T17:10:30: [Poll] ── Cycle start: 2026-06-17T11:40:30.588Z ──
+2026-06-17T17:10:30: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:30.611Z...
+2026-06-17T17:10:33: [AuditFetcher] No new audit events.
+2026-06-17T17:10:33: [Poll] No events this cycle.
+2026-06-17T17:10:40: 
+2026-06-17T17:10:40: [Poll] ── Cycle start: 2026-06-17T11:40:40.588Z ──
+2026-06-17T17:10:40: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:40.611Z...
+2026-06-17T17:10:43: [AuditFetcher] No new audit events.
+2026-06-17T17:10:43: [Poll] No events this cycle.
+2026-06-17T17:10:50: 
+2026-06-17T17:10:50: [Poll] ── Cycle start: 2026-06-17T11:40:50.588Z ──
+2026-06-17T17:10:50: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:40:50.611Z...
+2026-06-17T17:10:53: [AuditFetcher] No new audit events.
+2026-06-17T17:10:53: [Poll] No events this cycle.
+2026-06-17T17:11:00: 
+2026-06-17T17:11:00: [Poll] ── Cycle start: 2026-06-17T11:41:00.588Z ──
+2026-06-17T17:11:00: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:00.611Z...
+2026-06-17T17:11:03: [AuditFetcher] No new audit events.
+2026-06-17T17:11:03: [Poll] No events this cycle.
+2026-06-17T17:11:10: 
+2026-06-17T17:11:10: [Poll] ── Cycle start: 2026-06-17T11:41:10.589Z ──
+2026-06-17T17:11:10: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:10.612Z...
+2026-06-17T17:11:13: [AuditFetcher] No new audit events.
+2026-06-17T17:11:13: [Poll] No events this cycle.
+2026-06-17T17:11:20: 
+2026-06-17T17:11:20: [Poll] ── Cycle start: 2026-06-17T11:41:20.590Z ──
+2026-06-17T17:11:20: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:20.612Z...
+2026-06-17T17:11:23: [AuditFetcher] No new audit events.
+2026-06-17T17:11:23: [Poll] No events this cycle.
+2026-06-17T17:11:30: 
+2026-06-17T17:11:30: [Poll] ── Cycle start: 2026-06-17T11:41:30.590Z ──
+2026-06-17T17:11:30: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:30.613Z...
+2026-06-17T17:11:31: ◇ injected env (14) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-17T17:11:31: ◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+2026-06-17T17:11:31: ◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+2026-06-17T17:11:31: ◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+2026-06-17T17:11:31: ===========================================
+2026-06-17T17:11:31:    DBGuard — Collector Service v2
+2026-06-17T17:11:31: ===========================================
+2026-06-17T17:11:31: Poll interval : 10s
+2026-06-17T17:11:31: Processor URL : http://localhost:4000/ingest
+2026-06-17T17:11:31: Buffer file   : /opt/dbguard/event_buffer.jsonl
+2026-06-17T17:11:31: Collection    : Full-DB (Option B) — all schemas
+2026-06-17T17:11:31: ===========================================
+2026-06-17T17:11:31: 
+2026-06-17T17:11:31: 
+2026-06-17T17:11:31: [Poll] ── Cycle start: 2026-06-17T11:41:31.950Z ──
+2026-06-17T17:11:32: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:32.026Z...
+2026-06-17T17:11:35: [AuditFetcher] No new audit events.
+2026-06-17T17:11:35: [Poll] No events this cycle.
+2026-06-17T17:11:45: 
+2026-06-17T17:11:45: [Poll] ── Cycle start: 2026-06-17T11:41:45.059Z ──
+2026-06-17T17:11:45: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:45.083Z...
+2026-06-17T17:11:48: [AuditFetcher] No new audit events.
+2026-06-17T17:11:48: [Poll] No events this cycle.
+2026-06-17T17:11:55: 
+2026-06-17T17:11:55: [Poll] ── Cycle start: 2026-06-17T11:41:55.059Z ──
+2026-06-17T17:11:55: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:41:55.083Z...
+2026-06-17T17:11:58: [AuditFetcher] No new audit events.
+2026-06-17T17:11:58: [Poll] No events this cycle.
+2026-06-17T17:12:05: 
+2026-06-17T17:12:05: [Poll] ── Cycle start: 2026-06-17T11:42:05.061Z ──
+2026-06-17T17:12:05: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:05.085Z...
+2026-06-17T17:12:08: [AuditFetcher] No new audit events.
+2026-06-17T17:12:08: [Poll] No events this cycle.
+2026-06-17T17:12:15: 
+2026-06-17T17:12:15: [Poll] ── Cycle start: 2026-06-17T11:42:15.062Z ──
+2026-06-17T17:12:15: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:15.085Z...
+2026-06-17T17:12:18: [AuditFetcher] No new audit events.
+2026-06-17T17:12:18: [Poll] No events this cycle.
+2026-06-17T17:12:25: 
+2026-06-17T17:12:25: [Poll] ── Cycle start: 2026-06-17T11:42:25.061Z ──
+2026-06-17T17:12:25: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:25.084Z...
+2026-06-17T17:12:28: [AuditFetcher] No new audit events.
+2026-06-17T17:12:28: [Poll] No events this cycle.
+2026-06-17T17:12:35: 
+2026-06-17T17:12:35: [Poll] ── Cycle start: 2026-06-17T11:42:35.062Z ──
+2026-06-17T17:12:35: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:35.085Z...
+2026-06-17T17:12:38: [AuditFetcher] No new audit events.
+2026-06-17T17:12:38: [Poll] No events this cycle.
+2026-06-17T17:12:45: 
+2026-06-17T17:12:45: [Poll] ── Cycle start: 2026-06-17T11:42:45.062Z ──
+2026-06-17T17:12:45: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:45.085Z...
+2026-06-17T17:12:48: [AuditFetcher] No new audit events.
+2026-06-17T17:12:48: [Poll] No events this cycle.
+2026-06-17T17:12:55: 
+2026-06-17T17:12:55: [Poll] ── Cycle start: 2026-06-17T11:42:55.063Z ──
+2026-06-17T17:12:55: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:42:55.085Z...
+2026-06-17T17:12:58: [AuditFetcher] No new audit events.
+2026-06-17T17:12:58: [Poll] No events this cycle.
+2026-06-17T17:13:05: 
+2026-06-17T17:13:05: [Poll] ── Cycle start: 2026-06-17T11:43:05.063Z ──
+2026-06-17T17:13:05: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:05.086Z...
+2026-06-17T17:13:08: [AuditFetcher] No new audit events.
+2026-06-17T17:13:08: [Poll] No events this cycle.
+2026-06-17T17:13:15: 
+2026-06-17T17:13:15: [Poll] ── Cycle start: 2026-06-17T11:43:15.063Z ──
+2026-06-17T17:13:15: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:15.087Z...
+2026-06-17T17:13:18: [AuditFetcher] No new audit events.
+2026-06-17T17:13:18: [Poll] No events this cycle.
+2026-06-17T17:13:25: 
+2026-06-17T17:13:25: [Poll] ── Cycle start: 2026-06-17T11:43:25.063Z ──
+2026-06-17T17:13:25: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:25.087Z...
+2026-06-17T17:13:28: [AuditFetcher] No new audit events.
+2026-06-17T17:13:28: [Poll] No events this cycle.
+2026-06-17T17:13:35: 
+2026-06-17T17:13:35: [Poll] ── Cycle start: 2026-06-17T11:43:35.063Z ──
+2026-06-17T17:13:35: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:35.085Z...
+2026-06-17T17:13:38: [AuditFetcher] No new audit events.
+2026-06-17T17:13:38: [Poll] No events this cycle.
+2026-06-17T17:13:45: 
+2026-06-17T17:13:45: [Poll] ── Cycle start: 2026-06-17T11:43:45.063Z ──
+2026-06-17T17:13:45: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:45.087Z...
+2026-06-17T17:13:48: [AuditFetcher] No new audit events.
+2026-06-17T17:13:48: [Poll] No events this cycle.
+2026-06-17T17:13:55: 
+2026-06-17T17:13:55: [Poll] ── Cycle start: 2026-06-17T11:43:55.064Z ──
+2026-06-17T17:13:55: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:43:55.086Z...
+2026-06-17T17:13:58: [AuditFetcher] No new audit events.
+2026-06-17T17:13:58: [Poll] No events this cycle.
+2026-06-17T17:14:05: 
+2026-06-17T17:14:05: [Poll] ── Cycle start: 2026-06-17T11:44:05.064Z ──
+2026-06-17T17:14:05: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:44:05.088Z...
+2026-06-17T17:14:08: [AuditFetcher] No new audit events.
+2026-06-17T17:14:08: [Poll] No events this cycle.
+2026-06-17T17:14:15: 
+2026-06-17T17:14:15: [Poll] ── Cycle start: 2026-06-17T11:44:15.064Z ──
+2026-06-17T17:14:15: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:44:15.087Z...
+2026-06-17T17:14:18: [AuditFetcher] No new audit events.
+2026-06-17T17:14:18: [Poll] No events this cycle.
+2026-06-17T17:14:25: 
+2026-06-17T17:14:25: [Poll] ── Cycle start: 2026-06-17T11:44:25.064Z ──
+2026-06-17T17:14:25: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:44:25.087Z...
+2026-06-17T17:14:28: [AuditFetcher] No new audit events.
+2026-06-17T17:14:28: [Poll] No events this cycle.
+2026-06-17T17:14:35: 
+2026-06-17T17:14:35: [Poll] ── Cycle start: 2026-06-17T11:44:35.064Z ──
+2026-06-17T17:14:35: [AuditFetcher] Polling for events from 2026-06-17T11:13:23.046Z to now--> 2026-06-17T11:44:35.087Z...
+2026-06-17T17:14:38: [AuditFetcher] Fetched 52 event(s). Range: 2026-06-17T11:13:23.046Z → 2026-06-17T11:44:35.049Z
+2026-06-17T17:14:38: [IPFetcher] Collected 1 IP session(s).
+2026-06-17T17:14:38: [Poll] Sent 1 IP session(s) to processor.
+2026-06-17T17:14:38: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:14:38: [Enrichment] undoMap keys: []
+2026-06-17T17:14:38: [Enrichment] Expected keys: []
+2026-06-17T17:14:38: [Poll] Total to send: 52 (fresh: 52, buffered: 0)
+2026-06-17T17:14:44: [Sender] Sent 52 event(s). Processor status: 200
+2026-06-17T17:14:44: [Poll] Send result: SUCCESS
+2026-06-17T17:14:44: [AuditFetcher] Saved last poll time: 2026-06-17T11:44:35.049Z
+2026-06-17T17:14:44: [Poll] Poll time advanced to 2026-06-17T11:44:35.049Z
+2026-06-17T17:14:45: 
+2026-06-17T17:14:45: [Poll] ── Cycle start: 2026-06-17T11:44:45.065Z ──
+2026-06-17T17:14:45: [AuditFetcher] Polling for events from 2026-06-17T11:44:35.049Z to now--> 2026-06-17T11:44:45.088Z...
+2026-06-17T17:14:48: [AuditFetcher] Fetched 183 event(s). Range: 2026-06-17T11:44:35.049Z → 2026-06-17T11:44:40.351Z
+2026-06-17T17:14:48: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:14:48: [Enrichment] undoMap keys: []
+2026-06-17T17:14:48: [Enrichment] Expected keys: []
+2026-06-17T17:14:48: [Poll] Total to send: 183 (fresh: 183, buffered: 0)
+2026-06-17T17:14:54: [Sender] Sent 183 event(s). Processor status: 200
+2026-06-17T17:14:54: [Poll] Send result: SUCCESS
+2026-06-17T17:14:54: [AuditFetcher] Saved last poll time: 2026-06-17T11:44:40.351Z
+2026-06-17T17:14:54: [Poll] Poll time advanced to 2026-06-17T11:44:40.351Z
+2026-06-17T17:14:55: 
+2026-06-17T17:14:55: [Poll] ── Cycle start: 2026-06-17T11:44:55.064Z ──
+2026-06-17T17:14:55: [AuditFetcher] Polling for events from 2026-06-17T11:44:40.351Z to now--> 2026-06-17T11:44:55.087Z...
+2026-06-17T17:14:58: [AuditFetcher] No new audit events.
+2026-06-17T17:14:58: [Poll] No events this cycle.
+2026-06-17T17:15:05: 
+2026-06-17T17:15:05: [Poll] ── Cycle start: 2026-06-17T11:45:05.065Z ──
+2026-06-17T17:15:05: [AuditFetcher] Polling for events from 2026-06-17T11:44:40.351Z to now--> 2026-06-17T11:45:05.089Z...
+2026-06-17T17:15:08: [AuditFetcher] No new audit events.
+2026-06-17T17:15:08: [Poll] No events this cycle.
+2026-06-17T17:15:15: 
+2026-06-17T17:15:15: [Poll] ── Cycle start: 2026-06-17T11:45:15.065Z ──
+2026-06-17T17:15:15: [AuditFetcher] Polling for events from 2026-06-17T11:44:40.351Z to now--> 2026-06-17T11:45:15.088Z...
+2026-06-17T17:15:18: [AuditFetcher] No new audit events.
+2026-06-17T17:15:18: [Poll] No events this cycle.
+2026-06-17T17:15:25: 
+2026-06-17T17:15:25: [Poll] ── Cycle start: 2026-06-17T11:45:25.063Z ──
+2026-06-17T17:15:25: [AuditFetcher] Polling for events from 2026-06-17T11:44:40.351Z to now--> 2026-06-17T11:45:25.087Z...
+2026-06-17T17:15:28: [AuditFetcher] Fetched 158 event(s). Range: 2026-06-17T11:44:40.351Z → 2026-06-17T11:45:22.684Z
+2026-06-17T17:15:28: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:15:28: [Enrichment] undoMap keys: []
+2026-06-17T17:15:28: [Enrichment] Expected keys: []
+2026-06-17T17:15:28: [Poll] Total to send: 158 (fresh: 158, buffered: 0)
+2026-06-17T17:15:34: [Sender] Sent 158 event(s). Processor status: 200
+2026-06-17T17:15:34: [Poll] Send result: SUCCESS
+2026-06-17T17:15:34: [AuditFetcher] Saved last poll time: 2026-06-17T11:45:22.684Z
+2026-06-17T17:15:34: [Poll] Poll time advanced to 2026-06-17T11:45:22.684Z
+2026-06-17T17:15:35: 
+2026-06-17T17:15:35: [Poll] ── Cycle start: 2026-06-17T11:45:35.064Z ──
+2026-06-17T17:15:35: [AuditFetcher] Polling for events from 2026-06-17T11:45:22.684Z to now--> 2026-06-17T11:45:35.088Z...
+2026-06-17T17:15:38: [AuditFetcher] Fetched 44 event(s). Range: 2026-06-17T11:45:22.684Z → 2026-06-17T11:45:34.750Z
+2026-06-17T17:15:38: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:15:38: [Enrichment] undoMap keys: []
+2026-06-17T17:15:38: [Enrichment] Expected keys: []
+2026-06-17T17:15:38: [Poll] Total to send: 44 (fresh: 44, buffered: 0)
+2026-06-17T17:15:43: [Sender] Sent 44 event(s). Processor status: 200
+2026-06-17T17:15:43: [Poll] Send result: SUCCESS
+2026-06-17T17:15:43: [AuditFetcher] Saved last poll time: 2026-06-17T11:45:34.750Z
+2026-06-17T17:15:43: [Poll] Poll time advanced to 2026-06-17T11:45:34.750Z
+2026-06-17T17:15:45: 
+2026-06-17T17:15:45: [Poll] ── Cycle start: 2026-06-17T11:45:45.064Z ──
+2026-06-17T17:15:45: [AuditFetcher] Polling for events from 2026-06-17T11:45:34.750Z to now--> 2026-06-17T11:45:45.087Z...
+2026-06-17T17:15:48: [AuditFetcher] Fetched 4 event(s). Range: 2026-06-17T11:45:34.750Z → 2026-06-17T11:45:35.254Z
+2026-06-17T17:15:48: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:15:48: [Enrichment] undoMap keys: []
+2026-06-17T17:15:48: [Enrichment] Expected keys: []
+2026-06-17T17:15:48: [Poll] Total to send: 4 (fresh: 4, buffered: 0)
+2026-06-17T17:15:48: [Sender] Sent 4 event(s). Processor status: 200
+2026-06-17T17:15:48: [Poll] Send result: SUCCESS
+2026-06-17T17:15:48: [AuditFetcher] Saved last poll time: 2026-06-17T11:45:35.254Z
+2026-06-17T17:15:48: [Poll] Poll time advanced to 2026-06-17T11:45:35.254Z
+2026-06-17T17:15:55: 
+2026-06-17T17:15:55: [Poll] ── Cycle start: 2026-06-17T11:45:55.064Z ──
+2026-06-17T17:15:55: [AuditFetcher] Polling for events from 2026-06-17T11:45:35.254Z to now--> 2026-06-17T11:45:55.088Z...
+2026-06-17T17:15:58: [AuditFetcher] No new audit events.
+2026-06-17T17:15:58: [Poll] No events this cycle.
+2026-06-17T17:16:05: 
+2026-06-17T17:16:05: [Poll] ── Cycle start: 2026-06-17T11:46:05.066Z ──
+2026-06-17T17:16:05: [AuditFetcher] Polling for events from 2026-06-17T11:45:35.254Z to now--> 2026-06-17T11:46:05.089Z...
+2026-06-17T17:16:08: [AuditFetcher] No new audit events.
+2026-06-17T17:16:08: [Poll] No events this cycle.
+2026-06-17T17:16:15: 
+2026-06-17T17:16:15: [Poll] ── Cycle start: 2026-06-17T11:46:15.066Z ──
+2026-06-17T17:16:15: [AuditFetcher] Polling for events from 2026-06-17T11:45:35.254Z to now--> 2026-06-17T11:46:15.089Z...
+2026-06-17T17:16:18: [AuditFetcher] No new audit events.
+2026-06-17T17:16:18: [Poll] No events this cycle.
+2026-06-17T17:16:25: 
+2026-06-17T17:16:25: [Poll] ── Cycle start: 2026-06-17T11:46:25.065Z ──
+2026-06-17T17:16:25: [AuditFetcher] Polling for events from 2026-06-17T11:45:35.254Z to now--> 2026-06-17T11:46:25.088Z...
+2026-06-17T17:16:28: [AuditFetcher] Fetched 111 event(s). Range: 2026-06-17T11:45:35.254Z → 2026-06-17T11:46:25.021Z
+2026-06-17T17:16:28: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:16:28: [Enrichment] undoMap keys: []
+2026-06-17T17:16:28: [Enrichment] Expected keys: []
+2026-06-17T17:16:28: [Poll] Total to send: 111 (fresh: 111, buffered: 0)
+2026-06-17T17:16:34: [Sender] Sent 111 event(s). Processor status: 200
+2026-06-17T17:16:34: [Poll] Send result: SUCCESS
+2026-06-17T17:16:34: [AuditFetcher] Saved last poll time: 2026-06-17T11:46:25.021Z
+2026-06-17T17:16:34: [Poll] Poll time advanced to 2026-06-17T11:46:25.021Z
+2026-06-17T17:16:35: 
+2026-06-17T17:16:35: [Poll] ── Cycle start: 2026-06-17T11:46:35.065Z ──
+2026-06-17T17:16:35: [AuditFetcher] Polling for events from 2026-06-17T11:46:25.021Z to now--> 2026-06-17T11:46:35.088Z...
+2026-06-17T17:16:38: [AuditFetcher] Fetched 446 event(s). Range: 2026-06-17T11:46:25.021Z → 2026-06-17T11:46:33.110Z
+2026-06-17T17:16:38: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:16:38: [Enrichment] undoMap keys: []
+2026-06-17T17:16:38: [Enrichment] Expected keys: []
+2026-06-17T17:16:38: [Poll] Total to send: 446 (fresh: 446, buffered: 0)
+2026-06-17T17:16:45: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:16:55: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:16:55: [Sender] Sent 446 event(s). Processor status: 200
+2026-06-17T17:16:55: [Poll] Send result: SUCCESS
+2026-06-17T17:16:55: [AuditFetcher] Saved last poll time: 2026-06-17T11:46:33.110Z
+2026-06-17T17:16:55: [Poll] Poll time advanced to 2026-06-17T11:46:33.110Z
+2026-06-17T17:17:05: 
+2026-06-17T17:17:05: [Poll] ── Cycle start: 2026-06-17T11:47:05.064Z ──
+2026-06-17T17:17:05: [AuditFetcher] Polling for events from 2026-06-17T11:46:33.110Z to now--> 2026-06-17T11:47:05.087Z...
+2026-06-17T17:17:08: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T11:46:33.110Z → 2026-06-17T11:46:48.251Z
+2026-06-17T17:17:08: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:17:08: [Enrichment] undoMap keys: []
+2026-06-17T17:17:08: [Enrichment] Expected keys: []
+2026-06-17T17:17:08: [Poll] Total to send: 500 (fresh: 500, buffered: 0)
+2026-06-17T17:17:15: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:17:25: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:17:26: [Sender] Sent 500 event(s). Processor status: 200
+2026-06-17T17:17:26: [Poll] Send result: SUCCESS
+2026-06-17T17:17:26: [AuditFetcher] Saved last poll time: 2026-06-17T11:46:48.251Z
+2026-06-17T17:17:26: [Poll] Poll time advanced to 2026-06-17T11:46:48.251Z
+2026-06-17T17:17:35: 
+2026-06-17T17:17:35: [Poll] ── Cycle start: 2026-06-17T11:47:35.065Z ──
+2026-06-17T17:17:35: [AuditFetcher] Polling for events from 2026-06-17T11:46:48.251Z to now--> 2026-06-17T11:47:35.088Z...
+2026-06-17T17:17:38: [AuditFetcher] Fetched 331 event(s). Range: 2026-06-17T11:46:48.251Z → 2026-06-17T11:46:54.031Z
+2026-06-17T17:17:38: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:17:38: [Enrichment] undoMap keys: []
+2026-06-17T17:17:38: [Enrichment] Expected keys: []
+2026-06-17T17:17:38: [Poll] Total to send: 331 (fresh: 331, buffered: 0)
+2026-06-17T17:17:45: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:17:50: [Sender] Sent 331 event(s). Processor status: 200
+2026-06-17T17:17:50: [Poll] Send result: SUCCESS
+2026-06-17T17:17:50: [AuditFetcher] Saved last poll time: 2026-06-17T11:46:54.031Z
+2026-06-17T17:17:50: [Poll] Poll time advanced to 2026-06-17T11:46:54.031Z
+2026-06-17T17:17:55: 
+2026-06-17T17:17:55: [Poll] ── Cycle start: 2026-06-17T11:47:55.067Z ──
+2026-06-17T17:17:55: [AuditFetcher] Polling for events from 2026-06-17T11:46:54.031Z to now--> 2026-06-17T11:47:55.090Z...
+2026-06-17T17:17:58: [AuditFetcher] No new audit events.
+2026-06-17T17:17:58: [Poll] No events this cycle.
+2026-06-17T17:18:05: 
+2026-06-17T17:18:05: [Poll] ── Cycle start: 2026-06-17T11:48:05.067Z ──
+2026-06-17T17:18:05: [AuditFetcher] Polling for events from 2026-06-17T11:46:54.031Z to now--> 2026-06-17T11:48:05.090Z...
+2026-06-17T17:18:08: [AuditFetcher] No new audit events.
+2026-06-17T17:18:08: [Poll] No events this cycle.
+2026-06-17T17:18:15: 
+2026-06-17T17:18:15: [Poll] ── Cycle start: 2026-06-17T11:48:15.066Z ──
+2026-06-17T17:18:15: [AuditFetcher] Polling for events from 2026-06-17T11:46:54.031Z to now--> 2026-06-17T11:48:15.089Z...
+2026-06-17T17:18:18: [AuditFetcher] Fetched 1 event(s). Range: 2026-06-17T11:46:54.031Z → 2026-06-17T11:48:11.485Z
+2026-06-17T17:18:18: [LogMiner] UNDO enrichment requested for 1 event(s).
+2026-06-17T17:18:18: [LogMiner] Overall SCN range needed: 12491590 → 12492590
+2026-06-17T17:18:18: [LogMiner] Current DB SCN: 12492168
+2026-06-17T17:18:18: [LogMiner] V$ARCHIVED_LOG returned 0 log file(s) covering this range.
+2026-06-17T17:18:18: [LogMiner] No archived logs found — checking online redo log for recent SCNs...
+2026-06-17T17:18:18: [LogMiner] Using online redo log only: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:18:18: [LogMiner] Grouped into 1 date batch(es): [ 'ORCLCDB' ]
+2026-06-17T17:18:18: 
+2026-06-17T17:18:18: [LogMiner] ── Processing batch: ORCLCDB (1 log file(s)) ──
+2026-06-17T17:18:18: [LogMiner] Local file found: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:18:18: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T17:18:18: [LogMiner] Downloaded 0 file(s) from OCI for this batch.
+2026-06-17T17:18:18: [LogMiner] Starting session for batch: ORCLCDB
+2026-06-17T17:18:18: [LogMiner] SCN range: 12491590 → 12492168
+2026-06-17T17:18:18: [LogMiner] Log files (1): [ '/u01/app/oracle/oradata/ORCLCDB/redo02.log' ]
+2026-06-17T17:18:18: [LogMiner] Adding log file [1/1]: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:18:18: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T17:18:18: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T17:18:18: [LogMiner] Batch ORCLCDB: found 1 UNDO record(s).
+2026-06-17T17:18:18: [LogMiner] Session ended for batch: ORCLCDB
+2026-06-17T17:18:18: [LogMiner] Running total UNDO records: 0
+2026-06-17T17:18:18: 
+2026-06-17T17:18:18: [LogMiner] UNDO enrichment complete. Total records: 0
+2026-06-17T17:18:18: [Enrichment] undoMap keys: []
+2026-06-17T17:18:18: [Enrichment] Expected keys: [ 'APPUSER|EMPRECORDS_15JUNE|12492090' ]
+2026-06-17T17:18:18: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 9646, table: EMPRECORDS_15JUNE, scn: 12492090
+2026-06-17T17:18:18: [Poll] Total to send: 1 (fresh: 1, buffered: 0)
+2026-06-17T17:18:18: [Sender] Sent 1 event(s). Processor status: 200
+2026-06-17T17:18:18: [Poll] Send result: SUCCESS
+2026-06-17T17:18:18: [AuditFetcher] Saved last poll time: 2026-06-17T11:48:11.485Z
+2026-06-17T17:18:18: [Poll] Poll time advanced to 2026-06-17T11:48:11.485Z
+2026-06-17T17:18:25: 
+2026-06-17T17:18:25: [Poll] ── Cycle start: 2026-06-17T11:48:25.067Z ──
+2026-06-17T17:18:25: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:48:25.090Z...
+2026-06-17T17:18:28: [AuditFetcher] No new audit events.
+2026-06-17T17:18:28: [Poll] No events this cycle.
+2026-06-17T17:18:35: 
+2026-06-17T17:18:35: [Poll] ── Cycle start: 2026-06-17T11:48:35.068Z ──
+2026-06-17T17:18:35: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:48:35.090Z...
+2026-06-17T17:18:38: [AuditFetcher] No new audit events.
+2026-06-17T17:18:38: [Poll] No events this cycle.
+2026-06-17T17:18:45: 
+2026-06-17T17:18:45: [Poll] ── Cycle start: 2026-06-17T11:48:45.066Z ──
+2026-06-17T17:18:45: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:48:45.088Z...
+2026-06-17T17:18:48: [AuditFetcher] No new audit events.
+2026-06-17T17:18:48: [Poll] No events this cycle.
+2026-06-17T17:18:55: 
+2026-06-17T17:18:55: [Poll] ── Cycle start: 2026-06-17T11:48:55.067Z ──
+2026-06-17T17:18:55: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:48:55.090Z...
+2026-06-17T17:18:58: [AuditFetcher] No new audit events.
+2026-06-17T17:18:58: [Poll] No events this cycle.
+2026-06-17T17:19:05: 
+2026-06-17T17:19:05: [Poll] ── Cycle start: 2026-06-17T11:49:05.068Z ──
+2026-06-17T17:19:05: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:05.091Z...
+2026-06-17T17:19:08: [AuditFetcher] No new audit events.
+2026-06-17T17:19:08: [Poll] No events this cycle.
+2026-06-17T17:19:15: 
+2026-06-17T17:19:15: [Poll] ── Cycle start: 2026-06-17T11:49:15.067Z ──
+2026-06-17T17:19:15: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:15.090Z...
+2026-06-17T17:19:18: [AuditFetcher] No new audit events.
+2026-06-17T17:19:18: [Poll] No events this cycle.
+2026-06-17T17:19:25: 
+2026-06-17T17:19:25: [Poll] ── Cycle start: 2026-06-17T11:49:25.067Z ──
+2026-06-17T17:19:25: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:25.090Z...
+2026-06-17T17:19:28: [AuditFetcher] No new audit events.
+2026-06-17T17:19:28: [Poll] No events this cycle.
+2026-06-17T17:19:35: 
+2026-06-17T17:19:35: [Poll] ── Cycle start: 2026-06-17T11:49:35.068Z ──
+2026-06-17T17:19:35: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:35.091Z...
+2026-06-17T17:19:38: [AuditFetcher] No new audit events.
+2026-06-17T17:19:38: [Poll] No events this cycle.
+2026-06-17T17:19:45: 
+2026-06-17T17:19:45: [Poll] ── Cycle start: 2026-06-17T11:49:45.068Z ──
+2026-06-17T17:19:45: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:45.091Z...
+2026-06-17T17:19:48: [AuditFetcher] No new audit events.
+2026-06-17T17:19:48: [Poll] No events this cycle.
+2026-06-17T17:19:55: 
+2026-06-17T17:19:55: [Poll] ── Cycle start: 2026-06-17T11:49:55.068Z ──
+2026-06-17T17:19:55: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:49:55.090Z...
+2026-06-17T17:19:58: [AuditFetcher] No new audit events.
+2026-06-17T17:19:58: [Poll] No events this cycle.
+2026-06-17T17:20:05: 
+2026-06-17T17:20:05: [Poll] ── Cycle start: 2026-06-17T11:50:05.069Z ──
+2026-06-17T17:20:05: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:05.091Z...
+2026-06-17T17:20:08: [AuditFetcher] No new audit events.
+2026-06-17T17:20:08: [Poll] No events this cycle.
+2026-06-17T17:20:15: 
+2026-06-17T17:20:15: [Poll] ── Cycle start: 2026-06-17T11:50:15.068Z ──
+2026-06-17T17:20:15: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:15.093Z...
+2026-06-17T17:20:18: [AuditFetcher] No new audit events.
+2026-06-17T17:20:18: [Poll] No events this cycle.
+2026-06-17T17:20:25: 
+2026-06-17T17:20:25: [Poll] ── Cycle start: 2026-06-17T11:50:25.068Z ──
+2026-06-17T17:20:25: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:25.091Z...
+2026-06-17T17:20:28: [AuditFetcher] No new audit events.
+2026-06-17T17:20:28: [Poll] No events this cycle.
+2026-06-17T17:20:35: 
+2026-06-17T17:20:35: [Poll] ── Cycle start: 2026-06-17T11:50:35.069Z ──
+2026-06-17T17:20:35: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:35.091Z...
+2026-06-17T17:20:38: [AuditFetcher] No new audit events.
+2026-06-17T17:20:38: [Poll] No events this cycle.
+2026-06-17T17:20:45: 
+2026-06-17T17:20:45: [Poll] ── Cycle start: 2026-06-17T11:50:45.068Z ──
+2026-06-17T17:20:45: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:45.092Z...
+2026-06-17T17:20:48: [AuditFetcher] No new audit events.
+2026-06-17T17:20:48: [Poll] No events this cycle.
+2026-06-17T17:20:55: 
+2026-06-17T17:20:55: [Poll] ── Cycle start: 2026-06-17T11:50:55.070Z ──
+2026-06-17T17:20:55: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:50:55.093Z...
+2026-06-17T17:20:58: [AuditFetcher] No new audit events.
+2026-06-17T17:20:58: [Poll] No events this cycle.
+2026-06-17T17:21:05: 
+2026-06-17T17:21:05: [Poll] ── Cycle start: 2026-06-17T11:51:05.068Z ──
+2026-06-17T17:21:05: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:05.091Z...
+2026-06-17T17:21:08: [AuditFetcher] No new audit events.
+2026-06-17T17:21:08: [Poll] No events this cycle.
+2026-06-17T17:21:15: 
+2026-06-17T17:21:15: [Poll] ── Cycle start: 2026-06-17T11:51:15.069Z ──
+2026-06-17T17:21:15: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:15.092Z...
+2026-06-17T17:21:18: [AuditFetcher] No new audit events.
+2026-06-17T17:21:18: [Poll] No events this cycle.
+2026-06-17T17:21:25: 
+2026-06-17T17:21:25: [Poll] ── Cycle start: 2026-06-17T11:51:25.070Z ──
+2026-06-17T17:21:25: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:25.093Z...
+2026-06-17T17:21:28: [AuditFetcher] No new audit events.
+2026-06-17T17:21:28: [Poll] No events this cycle.
+2026-06-17T17:21:35: 
+2026-06-17T17:21:35: [Poll] ── Cycle start: 2026-06-17T11:51:35.070Z ──
+2026-06-17T17:21:35: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:35.093Z...
+2026-06-17T17:21:38: [AuditFetcher] No new audit events.
+2026-06-17T17:21:38: [Poll] No events this cycle.
+2026-06-17T17:21:45: 
+2026-06-17T17:21:45: [Poll] ── Cycle start: 2026-06-17T11:51:45.069Z ──
+2026-06-17T17:21:45: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:45.092Z...
+2026-06-17T17:21:48: [AuditFetcher] No new audit events.
+2026-06-17T17:21:48: [Poll] No events this cycle.
+2026-06-17T17:21:55: 
+2026-06-17T17:21:55: [Poll] ── Cycle start: 2026-06-17T11:51:55.070Z ──
+2026-06-17T17:21:55: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:51:55.093Z...
+2026-06-17T17:21:58: [AuditFetcher] No new audit events.
+2026-06-17T17:21:58: [Poll] No events this cycle.
+2026-06-17T17:22:05: 
+2026-06-17T17:22:05: [Poll] ── Cycle start: 2026-06-17T11:52:05.071Z ──
+2026-06-17T17:22:05: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:05.094Z...
+2026-06-17T17:22:08: [AuditFetcher] No new audit events.
+2026-06-17T17:22:08: [Poll] No events this cycle.
+2026-06-17T17:22:15: 
+2026-06-17T17:22:15: [Poll] ── Cycle start: 2026-06-17T11:52:15.071Z ──
+2026-06-17T17:22:15: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:15.094Z...
+2026-06-17T17:22:18: [AuditFetcher] No new audit events.
+2026-06-17T17:22:18: [Poll] No events this cycle.
+2026-06-17T17:22:25: 
+2026-06-17T17:22:25: [Poll] ── Cycle start: 2026-06-17T11:52:25.072Z ──
+2026-06-17T17:22:25: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:25.094Z...
+2026-06-17T17:22:28: [AuditFetcher] No new audit events.
+2026-06-17T17:22:28: [Poll] No events this cycle.
+2026-06-17T17:22:35: 
+2026-06-17T17:22:35: [Poll] ── Cycle start: 2026-06-17T11:52:35.072Z ──
+2026-06-17T17:22:35: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:35.094Z...
+2026-06-17T17:22:38: [AuditFetcher] No new audit events.
+2026-06-17T17:22:38: [Poll] No events this cycle.
+2026-06-17T17:22:45: 
+2026-06-17T17:22:45: [Poll] ── Cycle start: 2026-06-17T11:52:45.073Z ──
+2026-06-17T17:22:45: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:45.096Z...
+2026-06-17T17:22:48: [AuditFetcher] No new audit events.
+2026-06-17T17:22:48: [Poll] No events this cycle.
+2026-06-17T17:22:54: ◇ injected env (14) from .env // tip: ⌘ override existing { override: true }
+2026-06-17T17:22:54: ◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+2026-06-17T17:22:54: ◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+2026-06-17T17:22:54: ◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+2026-06-17T17:22:54: ===========================================
+2026-06-17T17:22:54:    DBGuard — Collector Service v2
+2026-06-17T17:22:54: ===========================================
+2026-06-17T17:22:54: Poll interval : 10s
+2026-06-17T17:22:54: Processor URL : http://localhost:4000/ingest
+2026-06-17T17:22:54: Buffer file   : /opt/dbguard/event_buffer.jsonl
+2026-06-17T17:22:54: Collection    : Full-DB (Option B) — all schemas
+2026-06-17T17:22:54: ===========================================
+2026-06-17T17:22:54: 
+2026-06-17T17:22:54: 
+2026-06-17T17:22:54: [Poll] ── Cycle start: 2026-06-17T11:52:54.126Z ──
+2026-06-17T17:22:54: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:52:54.200Z...
+2026-06-17T17:22:57: [AuditFetcher] No new audit events.
+2026-06-17T17:22:57: [Poll] No events this cycle.
+2026-06-17T17:23:07: 
+2026-06-17T17:23:07: [Poll] ── Cycle start: 2026-06-17T11:53:07.347Z ──
+2026-06-17T17:23:07: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:53:07.371Z...
+2026-06-17T17:23:10: [AuditFetcher] No new audit events.
+2026-06-17T17:23:10: [Poll] No events this cycle.
+2026-06-17T17:23:17: 
+2026-06-17T17:23:17: [Poll] ── Cycle start: 2026-06-17T11:53:17.348Z ──
+2026-06-17T17:23:17: [AuditFetcher] Polling for events from 2026-06-17T11:48:11.485Z to now--> 2026-06-17T11:53:17.374Z...
+2026-06-17T17:23:20: [AuditFetcher] Fetched 385 event(s). Range: 2026-06-17T11:48:11.485Z → 2026-06-17T11:53:17.313Z
+2026-06-17T17:23:20: [LogMiner] UNDO enrichment requested for 1 event(s).
+2026-06-17T17:23:20: [LogMiner] Overall SCN range needed: 12499652 → 12500652
+2026-06-17T17:23:20: [LogMiner] Current DB SCN: 12500623
+2026-06-17T17:23:20: [LogMiner] V$ARCHIVED_LOG returned 0 log file(s) covering this range.
+2026-06-17T17:23:20: [LogMiner] No archived logs found — checking online redo log for recent SCNs...
+2026-06-17T17:23:20: [LogMiner] Using online redo log only: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:23:20: [LogMiner] Grouped into 1 date batch(es): [ 'ORCLCDB' ]
+2026-06-17T17:23:20: 
+2026-06-17T17:23:20: [LogMiner] ── Processing batch: ORCLCDB (1 log file(s)) ──
+2026-06-17T17:23:20: [LogMiner] Local file found: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:23:20: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T17:23:20: [LogMiner] Downloaded 0 file(s) from OCI for this batch.
+2026-06-17T17:23:20: [LogMiner] Starting session for batch: ORCLCDB
+2026-06-17T17:23:20: [LogMiner] SCN range: 12499652 → 12500623
+2026-06-17T17:23:20: [LogMiner] Log files (1): [ '/u01/app/oracle/oradata/ORCLCDB/redo02.log' ]
+2026-06-17T17:23:20: [LogMiner] Adding log file [1/1]: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:23:20: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T17:23:20: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T17:23:20: [LogMiner] Batch ORCLCDB: found 1 UNDO record(s).
+2026-06-17T17:23:20: [LogMiner] Session ended for batch: ORCLCDB
+2026-06-17T17:23:20: [LogMiner] Running total UNDO records: 1
+2026-06-17T17:23:20: 
+2026-06-17T17:23:20: [LogMiner] UNDO enrichment complete. Total records: 1
+2026-06-17T17:23:20: [Enrichment] undoMap keys: [ 'APPUSER|EMPRECORDS_15JUNE|12500152' ]
+2026-06-17T17:23:20: [Enrichment] Expected keys: [ 'APPUSER|EMPRECORDS_15JUNE|12500152' ]
+2026-06-17T17:23:20: [Enrichment] undoMap keys: [ 'APPUSER|EMPRECORDS_15JUNE|12500152' ]
+2026-06-17T17:23:20: [Enrichment] undoMap sizes: [ 'APPUSER|EMPRECORDS_15JUNE|12500152 → 1 undo(s)' ]
+2026-06-17T17:23:20: [Poll] Total to send: 385 (fresh: 385, buffered: 0)
+2026-06-17T17:23:27: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:23:33: [Sender] Sent 385 event(s). Processor status: 200
+2026-06-17T17:23:33: [Poll] Send result: SUCCESS
+2026-06-17T17:23:33: [AuditFetcher] Saved last poll time: 2026-06-17T11:53:17.313Z
+2026-06-17T17:23:33: [Poll] Poll time advanced to 2026-06-17T11:53:17.313Z
+2026-06-17T17:23:37: 
+2026-06-17T17:23:37: [Poll] ── Cycle start: 2026-06-17T11:53:37.349Z ──
+2026-06-17T17:23:37: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.313Z to now--> 2026-06-17T11:53:37.373Z...
+2026-06-17T17:23:40: [AuditFetcher] Fetched 32 event(s). Range: 2026-06-17T11:53:17.313Z → 2026-06-17T11:53:17.848Z
+2026-06-17T17:23:40: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:23:40: [Enrichment] undoMap keys: []
+2026-06-17T17:23:40: [Enrichment] Expected keys: []
+2026-06-17T17:23:40: [Poll] Total to send: 32 (fresh: 32, buffered: 0)
+2026-06-17T17:23:44: [Sender] Sent 32 event(s). Processor status: 200
+2026-06-17T17:23:44: [Poll] Send result: SUCCESS
+2026-06-17T17:23:44: [AuditFetcher] Saved last poll time: 2026-06-17T11:53:17.848Z
+2026-06-17T17:23:44: [Poll] Poll time advanced to 2026-06-17T11:53:17.848Z
+2026-06-17T17:23:47: 
+2026-06-17T17:23:47: [Poll] ── Cycle start: 2026-06-17T11:53:47.350Z ──
+2026-06-17T17:23:47: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:53:47.373Z...
+2026-06-17T17:23:50: [AuditFetcher] No new audit events.
+2026-06-17T17:23:50: [Poll] No events this cycle.
+2026-06-17T17:23:57: 
+2026-06-17T17:23:57: [Poll] ── Cycle start: 2026-06-17T11:53:57.349Z ──
+2026-06-17T17:23:57: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:53:57.372Z...
+2026-06-17T17:24:00: [AuditFetcher] No new audit events.
+2026-06-17T17:24:00: [Poll] No events this cycle.
+2026-06-17T17:24:07: 
+2026-06-17T17:24:07: [Poll] ── Cycle start: 2026-06-17T11:54:07.349Z ──
+2026-06-17T17:24:07: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:07.371Z...
+2026-06-17T17:24:10: [AuditFetcher] No new audit events.
+2026-06-17T17:24:10: [Poll] No events this cycle.
+2026-06-17T17:24:17: 
+2026-06-17T17:24:17: [Poll] ── Cycle start: 2026-06-17T11:54:17.349Z ──
+2026-06-17T17:24:17: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:17.372Z...
+2026-06-17T17:24:20: [AuditFetcher] No new audit events.
+2026-06-17T17:24:20: [Poll] No events this cycle.
+2026-06-17T17:24:27: 
+2026-06-17T17:24:27: [Poll] ── Cycle start: 2026-06-17T11:54:27.349Z ──
+2026-06-17T17:24:27: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:27.373Z...
+2026-06-17T17:24:30: [AuditFetcher] No new audit events.
+2026-06-17T17:24:30: [Poll] No events this cycle.
+2026-06-17T17:24:37: 
+2026-06-17T17:24:37: [Poll] ── Cycle start: 2026-06-17T11:54:37.349Z ──
+2026-06-17T17:24:37: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:37.372Z...
+2026-06-17T17:24:40: [AuditFetcher] No new audit events.
+2026-06-17T17:24:40: [Poll] No events this cycle.
+2026-06-17T17:24:47: 
+2026-06-17T17:24:47: [Poll] ── Cycle start: 2026-06-17T11:54:47.350Z ──
+2026-06-17T17:24:47: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:47.374Z...
+2026-06-17T17:24:50: [AuditFetcher] No new audit events.
+2026-06-17T17:24:50: [Poll] No events this cycle.
+2026-06-17T17:24:57: 
+2026-06-17T17:24:57: [Poll] ── Cycle start: 2026-06-17T11:54:57.350Z ──
+2026-06-17T17:24:57: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:54:57.373Z...
+2026-06-17T17:25:00: [AuditFetcher] No new audit events.
+2026-06-17T17:25:00: [Poll] No events this cycle.
+2026-06-17T17:25:07: 
+2026-06-17T17:25:07: [Poll] ── Cycle start: 2026-06-17T11:55:07.350Z ──
+2026-06-17T17:25:07: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:55:07.374Z...
+2026-06-17T17:25:10: [AuditFetcher] No new audit events.
+2026-06-17T17:25:10: [Poll] No events this cycle.
+2026-06-17T17:25:17: 
+2026-06-17T17:25:17: [Poll] ── Cycle start: 2026-06-17T11:55:17.350Z ──
+2026-06-17T17:25:17: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:55:17.373Z...
+2026-06-17T17:25:20: [AuditFetcher] No new audit events.
+2026-06-17T17:25:20: [Poll] No events this cycle.
+2026-06-17T17:25:27: 
+2026-06-17T17:25:27: [Poll] ── Cycle start: 2026-06-17T11:55:27.350Z ──
+2026-06-17T17:25:27: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:55:27.373Z...
+2026-06-17T17:25:30: [AuditFetcher] No new audit events.
+2026-06-17T17:25:30: [Poll] No events this cycle.
+2026-06-17T17:25:37: 
+2026-06-17T17:25:37: [Poll] ── Cycle start: 2026-06-17T11:55:37.350Z ──
+2026-06-17T17:25:37: [AuditFetcher] Polling for events from 2026-06-17T11:53:17.848Z to now--> 2026-06-17T11:55:37.373Z...
+2026-06-17T17:25:40: [AuditFetcher] Fetched 304 event(s). Range: 2026-06-17T11:53:17.848Z → 2026-06-17T11:55:37.230Z
+2026-06-17T17:25:40: [LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+2026-06-17T17:25:40: [Enrichment] undoMap keys: []
+2026-06-17T17:25:40: [Enrichment] Expected keys: []
+2026-06-17T17:25:40: [Poll] Total to send: 304 (fresh: 304, buffered: 0)
+2026-06-17T17:25:47: [Poll] Previous cycle still running — skipping this tick.
+2026-06-17T17:25:52: [Sender] Sent 304 event(s). Processor status: 200
+2026-06-17T17:25:52: [Poll] Send result: SUCCESS
+2026-06-17T17:25:52: [AuditFetcher] Saved last poll time: 2026-06-17T11:55:37.230Z
+2026-06-17T17:25:52: [Poll] Poll time advanced to 2026-06-17T11:55:37.230Z
+2026-06-17T17:25:57: 
+2026-06-17T17:25:57: [Poll] ── Cycle start: 2026-06-17T11:55:57.350Z ──
+2026-06-17T17:25:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:37.230Z to now--> 2026-06-17T11:55:57.373Z...
+2026-06-17T17:26:00: [AuditFetcher] Fetched 146 event(s). Range: 2026-06-17T11:55:37.230Z → 2026-06-17T11:55:42.165Z
+2026-06-17T17:26:00: [LogMiner] UNDO enrichment requested for 2 event(s).
+2026-06-17T17:26:00: [LogMiner] Overall SCN range needed: 12506817 → 12508396
+2026-06-17T17:26:00: [LogMiner] Current DB SCN: 12508087
+2026-06-17T17:26:00: [LogMiner] V$ARCHIVED_LOG returned 0 log file(s) covering this range.
+2026-06-17T17:26:00: [LogMiner] No archived logs found — checking online redo log for recent SCNs...
+2026-06-17T17:26:00: [LogMiner] Using online redo log only: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:26:00: [LogMiner] Grouped into 1 date batch(es): [ 'ORCLCDB' ]
+2026-06-17T17:26:00: 
+2026-06-17T17:26:00: [LogMiner] ── Processing batch: ORCLCDB (1 log file(s)) ──
+2026-06-17T17:26:00: [LogMiner] Local file found: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:26:00: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T17:26:00: [LogMiner] Downloaded 0 file(s) from OCI for this batch.
+2026-06-17T17:26:00: [LogMiner] Starting session for batch: ORCLCDB
+2026-06-17T17:26:00: [LogMiner] SCN range: 12506817 → 12508087
+2026-06-17T17:26:00: [LogMiner] Log files (1): [ '/u01/app/oracle/oradata/ORCLCDB/redo02.log' ]
+2026-06-17T17:26:00: [LogMiner] Adding log file [1/1]: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+2026-06-17T17:26:00: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T17:26:00: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T17:26:00: [LogMiner] Batch ORCLCDB: found 2 UNDO record(s).
+2026-06-17T17:26:00: [LogMiner] Session ended for batch: ORCLCDB
+2026-06-17T17:26:00: [LogMiner] Running total UNDO records: 2
+2026-06-17T17:26:00: 
+2026-06-17T17:26:00: [LogMiner] UNDO enrichment complete. Total records: 2
+2026-06-17T17:26:00: [Enrichment] undoMap keys: [
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507317',
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507896'
+2026-06-17T17:26:00: ]
+2026-06-17T17:26:00: [Enrichment] Expected keys: [
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507317',
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507896'
+2026-06-17T17:26:00: ]
+2026-06-17T17:26:00: [Enrichment] undoMap keys: [
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507317',
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507896'
+2026-06-17T17:26:00: ]
+2026-06-17T17:26:00: [Enrichment] undoMap sizes: [
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507317 → 1 undo(s)',
+2026-06-17T17:26:00:   'APPUSER|EMPRECORDS_15JUNE|12507896 → 1 undo(s)'
+2026-06-17T17:26:00: ]
+2026-06-17T17:26:00: [Poll] Total to send: 146 (fresh: 146, buffered: 0)
+2026-06-17T17:26:06: [Sender] Sent 146 event(s). Processor status: 200
+2026-06-17T17:26:06: [Poll] Send result: SUCCESS
+2026-06-17T17:26:06: [AuditFetcher] Saved last poll time: 2026-06-17T11:55:42.165Z
+2026-06-17T17:26:06: [Poll] Poll time advanced to 2026-06-17T11:55:42.165Z
+2026-06-17T17:26:07: 
+2026-06-17T17:26:07: [Poll] ── Cycle start: 2026-06-17T11:56:07.350Z ──
+2026-06-17T17:26:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:07.374Z...
+2026-06-17T17:26:10: [AuditFetcher] No new audit events.
+2026-06-17T17:26:10: [Poll] No events this cycle.
+2026-06-17T17:26:17: 
+2026-06-17T17:26:17: [Poll] ── Cycle start: 2026-06-17T11:56:17.351Z ──
+2026-06-17T17:26:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:17.374Z...
+2026-06-17T17:26:20: [AuditFetcher] No new audit events.
+2026-06-17T17:26:20: [Poll] No events this cycle.
+2026-06-17T17:26:27: 
+2026-06-17T17:26:27: [Poll] ── Cycle start: 2026-06-17T11:56:27.351Z ──
+2026-06-17T17:26:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:27.375Z...
+2026-06-17T17:26:30: [AuditFetcher] No new audit events.
+2026-06-17T17:26:30: [Poll] No events this cycle.
+2026-06-17T17:26:37: 
+2026-06-17T17:26:37: [Poll] ── Cycle start: 2026-06-17T11:56:37.352Z ──
+2026-06-17T17:26:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:37.375Z...
+2026-06-17T17:26:40: [AuditFetcher] No new audit events.
+2026-06-17T17:26:40: [Poll] No events this cycle.
+2026-06-17T17:26:47: 
+2026-06-17T17:26:47: [Poll] ── Cycle start: 2026-06-17T11:56:47.351Z ──
+2026-06-17T17:26:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:47.374Z...
+2026-06-17T17:26:50: [AuditFetcher] No new audit events.
+2026-06-17T17:26:50: [Poll] No events this cycle.
+2026-06-17T17:26:57: 
+2026-06-17T17:26:57: [Poll] ── Cycle start: 2026-06-17T11:56:57.351Z ──
+2026-06-17T17:26:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:56:57.374Z...
+2026-06-17T17:27:00: [AuditFetcher] No new audit events.
+2026-06-17T17:27:00: [Poll] No events this cycle.
+2026-06-17T17:27:07: 
+2026-06-17T17:27:07: [Poll] ── Cycle start: 2026-06-17T11:57:07.351Z ──
+2026-06-17T17:27:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:07.375Z...
+2026-06-17T17:27:10: [AuditFetcher] No new audit events.
+2026-06-17T17:27:10: [Poll] No events this cycle.
+2026-06-17T17:27:17: 
+2026-06-17T17:27:17: [Poll] ── Cycle start: 2026-06-17T11:57:17.353Z ──
+2026-06-17T17:27:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:17.376Z...
+2026-06-17T17:27:20: [AuditFetcher] No new audit events.
+2026-06-17T17:27:20: [Poll] No events this cycle.
+2026-06-17T17:27:27: 
+2026-06-17T17:27:27: [Poll] ── Cycle start: 2026-06-17T11:57:27.353Z ──
+2026-06-17T17:27:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:27.376Z...
+2026-06-17T17:27:30: [AuditFetcher] No new audit events.
+2026-06-17T17:27:30: [Poll] No events this cycle.
+2026-06-17T17:27:37: 
+2026-06-17T17:27:37: [Poll] ── Cycle start: 2026-06-17T11:57:37.353Z ──
+2026-06-17T17:27:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:37.376Z...
+2026-06-17T17:27:40: [AuditFetcher] No new audit events.
+2026-06-17T17:27:40: [Poll] No events this cycle.
+2026-06-17T17:27:47: 
+2026-06-17T17:27:47: [Poll] ── Cycle start: 2026-06-17T11:57:47.353Z ──
+2026-06-17T17:27:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:47.376Z...
+2026-06-17T17:27:50: [AuditFetcher] No new audit events.
+2026-06-17T17:27:50: [Poll] No events this cycle.
+2026-06-17T17:27:57: 
+2026-06-17T17:27:57: [Poll] ── Cycle start: 2026-06-17T11:57:57.354Z ──
+2026-06-17T17:27:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:57:57.377Z...
+2026-06-17T17:28:00: [AuditFetcher] No new audit events.
+2026-06-17T17:28:00: [Poll] No events this cycle.
+2026-06-17T17:28:07: 
+2026-06-17T17:28:07: [Poll] ── Cycle start: 2026-06-17T11:58:07.353Z ──
+2026-06-17T17:28:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:07.377Z...
+2026-06-17T17:28:10: [AuditFetcher] No new audit events.
+2026-06-17T17:28:10: [Poll] No events this cycle.
+2026-06-17T17:28:17: 
+2026-06-17T17:28:17: [Poll] ── Cycle start: 2026-06-17T11:58:17.355Z ──
+2026-06-17T17:28:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:17.378Z...
+2026-06-17T17:28:20: [AuditFetcher] No new audit events.
+2026-06-17T17:28:20: [Poll] No events this cycle.
+2026-06-17T17:28:27: 
+2026-06-17T17:28:27: [Poll] ── Cycle start: 2026-06-17T11:58:27.355Z ──
+2026-06-17T17:28:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:27.378Z...
+2026-06-17T17:28:30: [AuditFetcher] No new audit events.
+2026-06-17T17:28:30: [Poll] No events this cycle.
+2026-06-17T17:28:37: 
+2026-06-17T17:28:37: [Poll] ── Cycle start: 2026-06-17T11:58:37.356Z ──
+2026-06-17T17:28:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:37.379Z...
+2026-06-17T17:28:40: [AuditFetcher] No new audit events.
+2026-06-17T17:28:40: [Poll] No events this cycle.
+2026-06-17T17:28:47: 
+2026-06-17T17:28:47: [Poll] ── Cycle start: 2026-06-17T11:58:47.355Z ──
+2026-06-17T17:28:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:47.378Z...
+2026-06-17T17:28:50: [AuditFetcher] No new audit events.
+2026-06-17T17:28:50: [Poll] No events this cycle.
+2026-06-17T17:28:57: 
+2026-06-17T17:28:57: [Poll] ── Cycle start: 2026-06-17T11:58:57.356Z ──
+2026-06-17T17:28:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:58:57.379Z...
+2026-06-17T17:29:00: [AuditFetcher] No new audit events.
+2026-06-17T17:29:00: [Poll] No events this cycle.
+2026-06-17T17:29:07: 
+2026-06-17T17:29:07: [Poll] ── Cycle start: 2026-06-17T11:59:07.357Z ──
+2026-06-17T17:29:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:07.379Z...
+2026-06-17T17:29:10: [AuditFetcher] No new audit events.
+2026-06-17T17:29:10: [Poll] No events this cycle.
+2026-06-17T17:29:17: 
+2026-06-17T17:29:17: [Poll] ── Cycle start: 2026-06-17T11:59:17.357Z ──
+2026-06-17T17:29:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:17.450Z...
+2026-06-17T17:29:21: [AuditFetcher] No new audit events.
+2026-06-17T17:29:21: [Poll] No events this cycle.
+2026-06-17T17:29:27: 
+2026-06-17T17:29:27: [Poll] ── Cycle start: 2026-06-17T11:59:27.357Z ──
+2026-06-17T17:29:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:27.390Z...
+2026-06-17T17:29:31: [AuditFetcher] No new audit events.
+2026-06-17T17:29:31: [Poll] No events this cycle.
+2026-06-17T17:29:37: 
+2026-06-17T17:29:37: [Poll] ── Cycle start: 2026-06-17T11:59:37.358Z ──
+2026-06-17T17:29:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:37.380Z...
+2026-06-17T17:29:40: [AuditFetcher] No new audit events.
+2026-06-17T17:29:40: [Poll] No events this cycle.
+2026-06-17T17:29:47: 
+2026-06-17T17:29:47: [Poll] ── Cycle start: 2026-06-17T11:59:47.358Z ──
+2026-06-17T17:29:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:47.381Z...
+2026-06-17T17:29:50: [AuditFetcher] No new audit events.
+2026-06-17T17:29:50: [Poll] No events this cycle.
+2026-06-17T17:29:57: 
+2026-06-17T17:29:57: [Poll] ── Cycle start: 2026-06-17T11:59:57.358Z ──
+2026-06-17T17:29:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T11:59:57.381Z...
+2026-06-17T17:30:00: [AuditFetcher] No new audit events.
+2026-06-17T17:30:00: [Poll] No events this cycle.
+2026-06-17T17:30:07: 
+2026-06-17T17:30:07: [Poll] ── Cycle start: 2026-06-17T12:00:07.358Z ──
+2026-06-17T17:30:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:07.380Z...
+2026-06-17T17:30:10: [AuditFetcher] No new audit events.
+2026-06-17T17:30:10: [Poll] No events this cycle.
+2026-06-17T17:30:17: 
+2026-06-17T17:30:17: [Poll] ── Cycle start: 2026-06-17T12:00:17.359Z ──
+2026-06-17T17:30:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:17.381Z...
+2026-06-17T17:30:20: [AuditFetcher] No new audit events.
+2026-06-17T17:30:20: [Poll] No events this cycle.
+2026-06-17T17:30:27: 
+2026-06-17T17:30:27: [Poll] ── Cycle start: 2026-06-17T12:00:27.357Z ──
+2026-06-17T17:30:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:27.380Z...
+2026-06-17T17:30:30: [AuditFetcher] No new audit events.
+2026-06-17T17:30:30: [Poll] No events this cycle.
+2026-06-17T17:30:37: 
+2026-06-17T17:30:37: [Poll] ── Cycle start: 2026-06-17T12:00:37.358Z ──
+2026-06-17T17:30:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:37.381Z...
+2026-06-17T17:30:40: [AuditFetcher] No new audit events.
+2026-06-17T17:30:40: [Poll] No events this cycle.
+2026-06-17T17:30:47: 
+2026-06-17T17:30:47: [Poll] ── Cycle start: 2026-06-17T12:00:47.359Z ──
+2026-06-17T17:30:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:47.381Z...
+2026-06-17T17:30:50: [AuditFetcher] No new audit events.
+2026-06-17T17:30:50: [Poll] No events this cycle.
+2026-06-17T17:30:57: 
+2026-06-17T17:30:57: [Poll] ── Cycle start: 2026-06-17T12:00:57.359Z ──
+2026-06-17T17:30:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:00:57.381Z...
+2026-06-17T17:31:00: [AuditFetcher] No new audit events.
+2026-06-17T17:31:00: [Poll] No events this cycle.
+2026-06-17T17:31:07: 
+2026-06-17T17:31:07: [Poll] ── Cycle start: 2026-06-17T12:01:07.359Z ──
+2026-06-17T17:31:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:07.381Z...
+2026-06-17T17:31:10: [AuditFetcher] No new audit events.
+2026-06-17T17:31:10: [Poll] No events this cycle.
+2026-06-17T17:31:17: 
+2026-06-17T17:31:17: [Poll] ── Cycle start: 2026-06-17T12:01:17.358Z ──
+2026-06-17T17:31:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:17.381Z...
+2026-06-17T17:31:20: [AuditFetcher] No new audit events.
+2026-06-17T17:31:20: [Poll] No events this cycle.
+2026-06-17T17:31:27: 
+2026-06-17T17:31:27: [Poll] ── Cycle start: 2026-06-17T12:01:27.358Z ──
+2026-06-17T17:31:27: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:27.380Z...
+2026-06-17T17:31:30: [AuditFetcher] No new audit events.
+2026-06-17T17:31:30: [Poll] No events this cycle.
+2026-06-17T17:31:37: 
+2026-06-17T17:31:37: [Poll] ── Cycle start: 2026-06-17T12:01:37.358Z ──
+2026-06-17T17:31:37: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:37.381Z...
+2026-06-17T17:31:40: [AuditFetcher] No new audit events.
+2026-06-17T17:31:40: [Poll] No events this cycle.
+2026-06-17T17:31:47: 
+2026-06-17T17:31:47: [Poll] ── Cycle start: 2026-06-17T12:01:47.359Z ──
+2026-06-17T17:31:47: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:47.381Z...
+2026-06-17T17:31:50: [AuditFetcher] No new audit events.
+2026-06-17T17:31:50: [Poll] No events this cycle.
+2026-06-17T17:31:57: 
+2026-06-17T17:31:57: [Poll] ── Cycle start: 2026-06-17T12:01:57.359Z ──
+2026-06-17T17:31:57: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:01:57.381Z...
+2026-06-17T17:32:00: [AuditFetcher] No new audit events.
+2026-06-17T17:32:00: [Poll] No events this cycle.
+2026-06-17T17:32:07: 
+2026-06-17T17:32:07: [Poll] ── Cycle start: 2026-06-17T12:02:07.359Z ──
+2026-06-17T17:32:07: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:02:07.382Z...
+2026-06-17T17:32:10: [AuditFetcher] No new audit events.
+2026-06-17T17:32:10: [Poll] No events this cycle.
+2026-06-17T17:32:17: 
+2026-06-17T17:32:17: [Poll] ── Cycle start: 2026-06-17T12:02:17.359Z ──
+2026-06-17T17:32:17: [AuditFetcher] Polling for events from 2026-06-17T11:55:42.165Z to now--> 2026-06-17T12:02:17.383Z...

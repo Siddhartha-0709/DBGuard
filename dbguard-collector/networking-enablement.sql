@@ -1,0 +1,65 @@
+-- Staging table for IP capture on SOURCE Oracle 19c
+CREATE TABLE DBGUARD_SESSION_IPS (
+    ID              NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    SESSION_SID     NUMBER,
+    SESSION_SERIAL  NUMBER,
+    DB_USER         VARCHAR2(100),
+    CLIENT_IP       VARCHAR2(50),
+    CLIENT_HOST     VARCHAR2(200),
+    CLIENT_PROGRAM  VARCHAR2(200),
+    OS_USER         VARCHAR2(100),
+    LOGON_TIME      TIMESTAMP DEFAULT SYSTIMESTAMP,
+    IS_COLLECTED    NUMBER(1) DEFAULT 0,  -- collector marks 1 after pickup
+    COLLECTED_AT    TIMESTAMP
+);
+
+CREATE INDEX IDX_SIP_COLLECTED ON DBGUARD_SESSION_IPS(IS_COLLECTED, LOGON_TIME);
+CREATE INDEX IDX_SIP_USER ON DBGUARD_SESSION_IPS(DB_USER);
+
+-- Grant to audit user so collector can read and update
+GRANT SELECT, UPDATE ON DBGUARD_SESSION_IPS TO DBGUARD_AUDIT;
+
+CREATE OR REPLACE TRIGGER DBGUARD_CAPTURE_IP
+AFTER LOGON ON DATABASE
+DECLARE
+    v_ip      VARCHAR2(50);
+    v_host    VARCHAR2(200);
+    v_program VARCHAR2(200);
+    v_os_user VARCHAR2(100);
+    v_sid     NUMBER;
+    v_serial  NUMBER;
+BEGIN
+    -- Skip internal Oracle users
+    IF SYS_CONTEXT('USERENV','SESSION_USER') IN (
+        'SYS','SYSTEM','AUDSYS','DBSNMP','OUTLN',
+        'APPQOSSYS','DBGUARD_AUDIT','C##DBGUARD'
+    ) THEN
+        RETURN;
+    END IF;
+
+    v_ip      := SYS_CONTEXT('USERENV','IP_ADDRESS');
+    v_host    := SYS_CONTEXT('USERENV','HOST');
+    v_program := SYS_CONTEXT('USERENV','MODULE');
+    v_os_user := SYS_CONTEXT('USERENV','OS_USER');
+
+    SELECT SID, SERIAL#
+    INTO v_sid, v_serial
+    FROM V$SESSION
+    WHERE AUDSID = SYS_CONTEXT('USERENV','SESSIONID')
+      AND ROWNUM = 1;
+
+    INSERT INTO DBGUARD_SESSION_IPS (
+        SESSION_SID, SESSION_SERIAL, DB_USER,
+        CLIENT_IP, CLIENT_HOST, CLIENT_PROGRAM,
+        OS_USER, LOGON_TIME, IS_COLLECTED
+    ) VALUES (
+        v_sid, v_serial,
+        SYS_CONTEXT('USERENV','SESSION_USER'),
+        v_ip, v_host, v_program,
+        v_os_user, SYSTIMESTAMP, 0
+    );
+    COMMIT;
+EXCEPTION
+    WHEN OTHERS THEN NULL; -- Never block login due to monitoring failure
+END;
+/

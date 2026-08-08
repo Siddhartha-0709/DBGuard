@@ -1,0 +1,123 @@
+2026-06-17T15:50:53: ===========================================
+2026-06-17T15:50:53:    DBGuard — Collector Service v2
+2026-06-17T15:50:53: ===========================================
+2026-06-17T15:50:53: Poll interval : 10s
+2026-06-17T15:50:53: Processor URL : http://localhost:4000/ingest
+2026-06-17T15:50:53: Buffer file   : /opt/dbguard/event_buffer.jsonl
+2026-06-17T15:50:53: Collection    : Full-DB (Option B) — all schemas
+2026-06-17T15:50:53: ===========================================
+2026-06-17T15:50:53: 
+2026-06-17T15:50:53: 
+2026-06-17T15:50:53: [Poll] ── Cycle start: 2026-06-17T10:20:53.422Z ──
+2026-06-17T15:50:53: [AuditFetcher] Polling for events from 2026-06-16T11:05:16.538Z to now--> 2026-06-17T10:20:53.515Z...
+2026-06-17T15:51:00: [AuditFetcher] Fetched 500 event(s). Range: 2026-06-16T11:05:16.538Z → 2026-06-17T05:00:54.307Z
+2026-06-17T15:51:00: [IPFetcher] Collected 100 IP session(s).
+2026-06-17T15:51:02: [Poll] Sent 100 IP session(s) to processor.
+2026-06-17T15:51:02: [LogMiner] UNDO enrichment requested for 362 event(s).
+2026-06-17T15:51:02: [LogMiner] Overall SCN range needed: 11831497 → 12007694
+2026-06-17T15:51:02: [LogMiner] Current DB SCN: 12390145
+2026-06-17T15:51:02: [LogMiner] V$ARCHIVED_LOG returned 5 log file(s) covering this range.
+2026-06-17T15:51:02: [LogMiner] Grouped into 2 date batch(es): [ '2026_06_16', '2026_06_17' ]
+2026-06-17T15:51:02: 
+2026-06-17T15:51:02: [LogMiner] ── Processing batch: 2026_06_16 (1 log file(s)) ──
+2026-06-17T15:51:02: [LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:02: [OCI Download] File not on local disk — downloading from OCI...
+2026-06-17T15:51:02: [OCI Download] Object key : 2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:02: [OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:02: [OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_16/o1_mf_1_174_o32gpmc9_.arc" --file "/tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc"
+2026-06-17T15:51:03: [OCI Download] SUCCESS: 2026_06_16/o1_mf_1_174_o32gpmc9_.arc → /tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:03: [LogMiner] Resolved 1/1 log file(s) for this batch.
+2026-06-17T15:51:03: [LogMiner] Downloaded 1 file(s) from OCI for this batch.
+2026-06-17T15:51:03: [LogMiner] Starting session for batch: 2026_06_16
+2026-06-17T15:51:03: [LogMiner] SCN range: 11776874 → 11838757
+2026-06-17T15:51:03: [LogMiner] Log files (1): [ '/tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc' ]
+2026-06-17T15:51:03: [LogMiner] Adding log file [1/1]: /tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:03: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T15:51:03: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T15:51:05: [LogMiner] Batch 2026_06_16: found 18 UNDO record(s).
+2026-06-17T15:51:05: [LogMiner] Session ended for batch: 2026_06_16
+2026-06-17T15:51:05: [Cleanup] Deleting 1 downloaded file(s) from tmp...
+2026-06-17T15:51:05: [Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_16/o1_mf_1_174_o32gpmc9_.arc
+2026-06-17T15:51:05: [LogMiner] Running total UNDO records: 18
+2026-06-17T15:51:05: 
+2026-06-17T15:51:05: [LogMiner] ── Processing batch: 2026_06_17 (4 log file(s)) ──
+2026-06-17T15:51:05: [LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:05: [OCI Download] File not on local disk — downloading from OCI...
+2026-06-17T15:51:05: [OCI Download] Object key : 2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:05: [OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:05: [OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_17/o1_mf_1_175_o34bgsmx_.arc" --file "/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc"
+2026-06-17T15:51:06: [OCI Download] SUCCESS: 2026_06_17/o1_mf_1_175_o34bgsmx_.arc → /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:06: [LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:06: [OCI Download] File not on local disk — downloading from OCI...
+2026-06-17T15:51:06: [OCI Download] Object key : 2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:06: [OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:06: [OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_17/o1_mf_1_176_o34bh0gk_.arc" --file "/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc"
+2026-06-17T15:51:08: [OCI Download] SUCCESS: 2026_06_17/o1_mf_1_176_o34bh0gk_.arc → /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:08: [LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:08: [OCI Download] File not on local disk — downloading from OCI...
+2026-06-17T15:51:08: [OCI Download] Object key : 2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:08: [OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:08: [OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_17/o1_mf_1_177_o34bj5k4_.arc" --file "/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc"
+2026-06-17T15:51:10: [OCI Download] SUCCESS: 2026_06_17/o1_mf_1_177_o34bj5k4_.arc → /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:10: [LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:10: [OCI Download] File not on local disk — downloading from OCI...
+2026-06-17T15:51:10: [OCI Download] Object key : 2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:10: [OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:10: [OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_17/o1_mf_1_178_o34bjfb6_.arc" --file "/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc"
+2026-06-17T15:51:12: [OCI Download] SUCCESS: 2026_06_17/o1_mf_1_178_o34bjfb6_.arc → /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:12: [LogMiner] Resolved 4/4 log file(s) for this batch.
+2026-06-17T15:51:12: [LogMiner] Downloaded 4 file(s) from OCI for this batch.
+2026-06-17T15:51:12: [LogMiner] Starting session for batch: 2026_06_17
+2026-06-17T15:51:12: [LogMiner] SCN range: 11838757 → 12053526
+2026-06-17T15:51:12: [LogMiner] Log files (4): [
+2026-06-17T15:51:12:   '/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc',
+2026-06-17T15:51:12:   '/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc',
+2026-06-17T15:51:12:   '/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc',
+2026-06-17T15:51:12:   '/tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc'
+2026-06-17T15:51:12: ]
+2026-06-17T15:51:12: [LogMiner] Adding log file [1/4]: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:12: [LogMiner] Adding log file [2/4]: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:12: [LogMiner] Adding log file [3/4]: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:12: [LogMiner] Adding log file [4/4]: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:12: [LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+2026-06-17T15:51:12: [LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+2026-06-17T15:51:26: [LogMiner] Batch 2026_06_17: found 0 UNDO record(s).
+2026-06-17T15:51:26: [LogMiner] Session ended for batch: 2026_06_17
+2026-06-17T15:51:26: [Cleanup] Deleting 4 downloaded file(s) from tmp...
+2026-06-17T15:51:26: [Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_175_o34bgsmx_.arc
+2026-06-17T15:51:27: [Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_176_o34bh0gk_.arc
+2026-06-17T15:51:27: [Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_177_o34bj5k4_.arc
+2026-06-17T15:51:27: [Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_17/o1_mf_1_178_o34bjfb6_.arc
+2026-06-17T15:51:27: [LogMiner] Running total UNDO records: 18
+2026-06-17T15:51:27: 
+2026-06-17T15:51:27: [LogMiner] UNDO enrichment complete. Total records: 18
+2026-06-17T15:51:27: [Enrichment] undoMap keys: [
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11812278',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11812286',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11812290',
+2026-06-17T15:51:27:   'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|11824166',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11829146',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11829151',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11829159',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_16JUNE|11832133',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_16JUNE|11832136',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_16JUNE|11832137',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_16JUNE|11832140'
+2026-06-17T15:51:27: ]
+2026-06-17T15:51:27: [Enrichment] Expected keys: [
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11831997',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11831999',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11832001',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11832002',
+2026-06-17T15:51:27:   'APPUSER|EMPRECORDS_15JUNE|11832004',
+2026-06-17T15:51:27:   'SYS|STATS_TARGET$|11912768',
+2026-06-17T15:51:27:   ... 262 more items
+2026-06-17T15:51:27: ]
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 59, table: EMPRECORDS_15JUNE, scn: 11831999
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 60, table: EMPRECORDS_15JUNE, scn: 11832001
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 61, table: EMPRECORDS_15JUNE, scn: 11832002
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 62, table: EMPRECORDS_15JUNE, scn: 11832004
+2026-06-17T15:51:27: [Sanitize] WARNING: DELETE event without SQL_UNDO — entry_id: 519, table: WRI$_HEATMAP_TOP_OBJECTS, scn: 11862464
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 591, table: WRI$_TOPN_METADATA, scn: 11862680
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 10124, table: STATS_TARGET$, scn: 11887766
+2026-06-17T15:51:27: [Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 10392, table: STATS_TARGET$, scn: 11888520

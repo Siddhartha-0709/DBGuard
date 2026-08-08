@@ -1,0 +1,37 @@
+-- CREATE TABLE
+CREATE TABLE EmpRecords_13June (
+    EMP_ID      NUMBER,
+    EMP_NAME    VARCHAR2(100),
+    DEPARTMENT  VARCHAR2(50),
+    SALARY      NUMBER(10,2),
+    HIRE_DATE   DATE
+);
+
+-- INSERT 5 RECORDS
+INSERT INTO EmpRecords_13June VALUES (1, 'Arjun Sharma',   'IT Security',  85000,  DATE '2021-03-15');
+INSERT INTO EmpRecords_13June VALUES (2, 'Priya Mehta',    'Finance',      92000,  DATE '2020-07-22');
+INSERT INTO EmpRecords_13June VALUES (3, 'Ravi Nair',      'Operations',   78000,  DATE '2022-01-10');
+INSERT INTO EmpRecords_13June VALUES (4, 'Sneha Pillai',   'HR',           71000,  DATE '2019-11-05');
+INSERT INTO EmpRecords_13June VALUES (5, 'Karan Malhotra', 'IT Security',  88000,  DATE '2023-06-01');
+COMMIT;
+
+-- UPDATE 1 RECORD
+UPDATE EmpRecords_13June SET SALARY = 999999 WHERE EMP_ID = 2;
+COMMIT;
+
+SELECT * FROM EMPLOYEES;
+
+UPDATE EMPLOYEES 
+SET SALARY = 20000
+WHERE 1=1 AND EMP_ID = 2;
+COMMIT;
+
+-- SELECT
+SELECT * FROM EmpRecords_13June WHERE EMP_ID = 3;
+
+-- DELETE 1 RECORD
+DELETE FROM EmpRecords_13June WHERE EMP_ID = 4;
+COMMIT;
+
+-- DROP TABLE
+DROP TABLE EmpRecords_13June;

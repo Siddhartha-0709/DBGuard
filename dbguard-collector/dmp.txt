@@ -1,0 +1,315 @@
+===========================================
+   DBGuard — Collector Service v2
+===========================================
+Poll interval : 10s
+Processor URL : http://localhost:4000/ingest
+Buffer file   : /opt/dbguard/event_buffer.jsonl
+Collection    : Full-DB (Option B) — all schemas
+===========================================
+
+
+[Poll] ── Cycle start: 2026-06-19T05:22:53.195Z ──
+[AuditFetcher] Polling for events from 2026-06-17T12:25:21.561Z to now--> 2026-06-19T05:22:53.295Z...
+[AuditFetcher] Fetched 500 event(s). Range: 2026-06-17T12:25:21.561Z → 2026-06-18T09:51:12.757Z
+[IPFetcher] Collected 5 IP session(s).
+[Poll] Sent 5 IP session(s) to processor.
+[LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+[Enrichment] undoMap keys: []
+[Enrichment] Expected keys: []
+[Poll] Total to send: 500 (fresh: 500, buffered: 0)
+[Sender] Sent 500 event(s). Processor status: 200
+[Poll] Send result: SUCCESS
+[AuditFetcher] Saved last poll time: 2026-06-18T09:51:12.757Z
+[Poll] Poll time advanced to 2026-06-18T09:51:12.757Z
+
+[Poll] ── Cycle start: 2026-06-19T05:23:25.426Z ──
+[AuditFetcher] Polling for events from 2026-06-18T09:51:12.757Z to now--> 2026-06-19T05:23:25.449Z...
+[AuditFetcher] Fetched 500 event(s). Range: 2026-06-18T09:51:12.757Z → 2026-06-18T11:52:49.627Z
+[LogMiner] UNDO enrichment requested for 11 event(s).
+[LogMiner] Overall SCN range needed: 12577741 → 12581651
+[LogMiner] Current DB SCN: 13029222
+[LogMiner] V$ARCHIVED_LOG returned 1 log file(s) covering this range.
+[LogMiner] Grouped into 1 date batch(es): [ '2026_06_18' ]
+
+[LogMiner] ── Processing batch: 2026_06_18 (1 log file(s)) ──
+[LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] File not on local disk — downloading from OCI...
+[OCI Download] Object key : 2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_18/o1_mf_1_201_o37q2dw4_.arc" --file "/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc"
+[OCI Download] SUCCESS: 2026_06_18/o1_mf_1_201_o37q2dw4_.arc → /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[LogMiner] Resolved 1/1 log file(s) for this batch.
+[LogMiner] Downloaded 1 file(s) from OCI for this batch.
+[LogMiner] Starting session for batch: 2026_06_18
+[LogMiner] SCN range: 12533175 → 12602919
+[LogMiner] Log files (1): [ '/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc' ]
+[LogMiner] Adding log file [1/1]: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+[LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+[LogMiner] Batch 2026_06_18: found 6 UNDO record(s).
+[LogMiner] Session ended for batch: 2026_06_18
+[Cleanup] Deleting 1 downloaded file(s) from tmp...
+[Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[LogMiner] Running total UNDO records: 6
+
+[LogMiner] UNDO enrichment complete. Total records: 6
+[Enrichment] undoMap keys: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534',
+  'APPUSER|TEST_AGENT2|12578241',
+  'APPUSER|TEST_AGENT2|12578976',
+  'APPUSER|TEST_AGENT2|12579415',
+  'APPUSER|TEST_AGENT2|12580232',
+  'APPUSER|TEST_AGENT2|12601560'
+]
+[Enrichment] Expected keys: [
+  'APPUSER|TEST_AGENT2|12578241',
+  'APPUSER|TEST_AGENT2|12578976',
+  'APPUSER|TEST_AGENT2|12579415',
+  'APPUSER|TEST_AGENT2|12579681',
+  'APPUSER|TEST_AGENT2|12579952',
+  'APPUSER|TEST_AGENT2|12580232',
+  'SYS|KET$_CLIENT_TASKS|12581083',
+  'SYS|SCHEDULER$_JOB_RUN_DETAILS|12581129',
+  'SYS|SCHEDULER$_EVENT_LOG|12581138',
+  'SYS|SCHEDULER$_WINDOW_DETAILS|12581144',
+  'SYS|SCHEDULER$_EVENT_LOG|12581151'
+]
+[Enrichment] undoMap keys: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534',
+  'APPUSER|TEST_AGENT2|12578241',
+  'APPUSER|TEST_AGENT2|12578976',
+  'APPUSER|TEST_AGENT2|12579415',
+  'APPUSER|TEST_AGENT2|12580232',
+  'APPUSER|TEST_AGENT2|12601560'
+]
+[Enrichment] undoMap sizes: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12578241 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12578976 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12579415 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12580232 → 4 undo(s)',
+  'APPUSER|TEST_AGENT2|12601560 → 1 undo(s)'
+]
+[Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 2748, table: TEST_AGENT2, scn: 12579681
+[Poll] Total to send: 500 (fresh: 500, buffered: 0)
+[Poll] Previous cycle still running — skipping this tick.
+[Poll] Previous cycle still running — skipping this tick.
+[Sender] Sent 500 event(s). Processor status: 200
+[Poll] Send result: SUCCESS
+[AuditFetcher] Saved last poll time: 2026-06-18T11:52:49.627Z
+[Poll] Poll time advanced to 2026-06-18T11:52:49.627Z
+
+[Poll] ── Cycle start: 2026-06-19T05:23:55.427Z ──
+[AuditFetcher] Polling for events from 2026-06-18T11:52:49.627Z to now--> 2026-06-19T05:23:55.451Z...
+[AuditFetcher] Fetched 500 event(s). Range: 2026-06-18T11:52:49.627Z → 2026-06-19T05:02:40.286Z
+[LogMiner] UNDO enrichment requested for 150 event(s).
+[LogMiner] Overall SCN range needed: 12601060 → 12691324
+[LogMiner] Current DB SCN: 13029398
+[LogMiner] V$ARCHIVED_LOG returned 4 log file(s) covering this range.
+[LogMiner] Grouped into 2 date batch(es): [ '2026_06_18', '2026_06_19' ]
+
+[LogMiner] ── Processing batch: 2026_06_18 (2 log file(s)) ──
+[LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] File not on local disk — downloading from OCI...
+[OCI Download] Object key : 2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_18/o1_mf_1_201_o37q2dw4_.arc" --file "/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc"
+[OCI Download] SUCCESS: 2026_06_18/o1_mf_1_201_o37q2dw4_.arc → /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[LogMiner] Local file NOT found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[OCI Download] File not on local disk — downloading from OCI...
+[OCI Download] Object key : 2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[OCI Download] Destination: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[OCI Download] Command    : /usr/bin/oci os object get --bucket-name DB19cArchiveLogs --region ap-hyderabad-1 --name "2026_06_18/o1_mf_1_202_o37sfjpy_.arc" --file "/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc"
+[OCI Download] SUCCESS: 2026_06_18/o1_mf_1_202_o37sfjpy_.arc → /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[LogMiner] Resolved 2/2 log file(s) for this batch.
+[LogMiner] Downloaded 2 file(s) from OCI for this batch.
+[LogMiner] Starting session for batch: 2026_06_18
+[LogMiner] SCN range: 12533175 → 12610990
+[LogMiner] Log files (2): [
+  '/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc',
+  '/tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc'
+]
+[LogMiner] Adding log file [1/2]: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[LogMiner] Adding log file [2/2]: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+[LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+[LogMiner] Batch 2026_06_18: found 8 UNDO record(s).
+[LogMiner] Session ended for batch: 2026_06_18
+[Cleanup] Deleting 2 downloaded file(s) from tmp...
+[Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_201_o37q2dw4_.arc
+[Cleanup] Deleted: /tmp/dbguard_archlogs/2026_06_18/o1_mf_1_202_o37sfjpy_.arc
+[LogMiner] Running total UNDO records: 8
+
+[LogMiner] ── Processing batch: 2026_06_19 (2 log file(s)) ──
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_203_o39mccrm_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc
+[LogMiner] Resolved 2/2 log file(s) for this batch.
+[LogMiner] Downloaded 0 file(s) from OCI for this batch.
+[LogMiner] Starting session for batch: 2026_06_19
+[LogMiner] SCN range: 12610990 → 12710052
+[LogMiner] Log files (2): [
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_203_o39mccrm_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc'
+]
+[LogMiner] Adding log file [1/2]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_203_o39mccrm_.arc
+[LogMiner] Adding log file [2/2]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc
+[LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+[LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+[Poll] Previous cycle still running — skipping this tick.
+[LogMiner] Batch 2026_06_19: found 0 UNDO record(s).
+[LogMiner] Session ended for batch: 2026_06_19
+[LogMiner] Running total UNDO records: 8
+
+[LogMiner] UNDO enrichment complete. Total records: 8
+[Enrichment] undoMap keys: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534',
+  'APPUSER|TEST_AGENT2|12578241',
+  'APPUSER|TEST_AGENT2|12578976',
+  'APPUSER|TEST_AGENT2|12579415',
+  'APPUSER|TEST_AGENT2|12580232',
+  'APPUSER|TEST_AGENT2|12601560',
+  'APPUSER|EMPLOYEES|12604854',
+  'APPUSER|EMPLOYEES|12604864'
+]
+[Enrichment] Expected keys: [
+  'APPUSER|TEST_AGENT2|12601560',
+  'APPUSER|EMPLOYEES|12604854',
+  'APPUSER|EMPLOYEES|12604864',
+  ... 50 more items
+]
+[Enrichment] undoMap keys: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534',
+  'APPUSER|TEST_AGENT2|12578241',
+  'APPUSER|TEST_AGENT2|12578976',
+  'APPUSER|TEST_AGENT2|12579415',
+  'APPUSER|TEST_AGENT2|12580232',
+  'APPUSER|TEST_AGENT2|12601560',
+  'APPUSER|EMPLOYEES|12604854',
+  'APPUSER|EMPLOYEES|12604864'
+]
+[Enrichment] undoMap sizes: [
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|12533534 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12578241 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12578976 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12579415 → 1 undo(s)',
+  'APPUSER|TEST_AGENT2|12580232 → 4 undo(s)',
+  'APPUSER|TEST_AGENT2|12601560 → 1 undo(s)',
+  'APPUSER|EMPLOYEES|12604854 → 1 undo(s)',
+  'APPUSER|EMPLOYEES|12604864 → 1 undo(s)'
+]
+[Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 6, table: WRI$_SEGADV_OBJLIST, scn: 12613616
+[Poll] Total to send: 500 (fresh: 500, buffered: 0)
+[Poll] Previous cycle still running — skipping this tick.
+[Poll] Previous cycle still running — skipping this tick.
+[Sender] Sent 500 event(s). Processor status: 200
+[Poll] Send result: SUCCESS
+[AuditFetcher] Saved last poll time: 2026-06-19T05:02:40.286Z
+[Poll] Poll time advanced to 2026-06-19T05:02:40.286Z
+
+[Poll] ── Cycle start: 2026-06-19T05:24:35.428Z ──
+[AuditFetcher] Polling for events from 2026-06-19T05:02:40.286Z to now--> 2026-06-19T05:24:35.451Z...
+[AuditFetcher] Fetched 500 event(s). Range: 2026-06-19T05:02:40.286Z → 2026-06-19T05:07:56.753Z
+[LogMiner] UNDO enrichment requested for 331 event(s).
+[LogMiner] Overall SCN range needed: 12690524 → 13022043
+[LogMiner] Current DB SCN: 13029604
+[LogMiner] V$ARCHIVED_LOG returned 8 log file(s) covering this range.
+[LogMiner] Adding online redo log for recent SCNs: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+[LogMiner] Grouped into 2 date batch(es): [ '2026_06_19', 'ORCLCDB' ]
+
+[LogMiner] ── Processing batch: 2026_06_19 (8 log file(s)) ──
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_205_o39mctfv_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_206_o39mfjpj_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_207_o39mfrbq_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_208_o39mfz64_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_209_o39mg7ts_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_210_o39mggj0_.arc
+[LogMiner] Local file found: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_211_o39mgnlg_.arc
+[LogMiner] Resolved 8/8 log file(s) for this batch.
+[LogMiner] Downloaded 0 file(s) from OCI for this batch.
+[LogMiner] Starting session for batch: 2026_06_19
+[LogMiner] SCN range: 12657569 → 13010863
+[LogMiner] Log files (8): [
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_205_o39mctfv_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_206_o39mfjpj_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_207_o39mfrbq_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_208_o39mfz64_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_209_o39mg7ts_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_210_o39mggj0_.arc',
+  '/u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_211_o39mgnlg_.arc'
+]
+[LogMiner] Adding log file [1/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_204_o39mclm7_.arc
+[LogMiner] Adding log file [2/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_205_o39mctfv_.arc
+[LogMiner] Adding log file [3/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_206_o39mfjpj_.arc
+[LogMiner] Adding log file [4/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_207_o39mfrbq_.arc
+[LogMiner] Adding log file [5/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_208_o39mfz64_.arc
+[LogMiner] Adding log file [6/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_209_o39mg7ts_.arc
+[LogMiner] Adding log file [7/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_210_o39mggj0_.arc
+[LogMiner] Adding log file [8/8]: /u01/app/oracle/archivelog/ORCLCDB/archivelog/2026_06_19/o1_mf_1_211_o39mgnlg_.arc
+[LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+[LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+[Poll] Previous cycle still running — skipping this tick.
+[Poll] Previous cycle still running — skipping this tick.
+[Poll] Previous cycle still running — skipping this tick.
+[LogMiner] Batch 2026_06_19: found 0 UNDO record(s).
+[LogMiner] Session ended for batch: 2026_06_19
+[LogMiner] Running total UNDO records: 0
+
+[LogMiner] ── Processing batch: ORCLCDB (1 log file(s)) ──
+[LogMiner] Local file found: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+[LogMiner] Resolved 1/1 log file(s) for this batch.
+[LogMiner] Downloaded 0 file(s) from OCI for this batch.
+[LogMiner] Starting session for batch: ORCLCDB
+[LogMiner] SCN range: 13010863 → 13029604
+[LogMiner] Log files (1): [ '/u01/app/oracle/oradata/ORCLCDB/redo02.log' ]
+[LogMiner] Adding log file [1/1]: /u01/app/oracle/oradata/ORCLCDB/redo02.log
+[LogMiner] Starting LogMiner (COMMITTED_DATA_ONLY + DICT_FROM_ONLINE_CATALOG)...
+[LogMiner] Querying V$LOGMNR_CONTENTS for UNDO records...
+[LogMiner] Batch ORCLCDB: found 3 UNDO record(s).
+[LogMiner] Session ended for batch: ORCLCDB
+[LogMiner] Running total UNDO records: 3
+
+[LogMiner] UNDO enrichment complete. Total records: 3
+[Enrichment] undoMap keys: [
+  'APPUSER|EMPLOYEES|13021475',
+  'APPUSER|EMPLOYEES|13021543',
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|13028864'
+]
+[Enrichment] Expected keys: [
+  'SYS|STATS_TARGET$|12691024',
+  'SYS|WRI$_OPTSTAT_OPR_TASKS|12691851',
+  ... 231 more items
+]
+[Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 29732, table: STATS_TARGET$, scn: 12691024
+[Enrichment] undoMap keys: [
+  'APPUSER|EMPLOYEES|13021475',
+  'APPUSER|EMPLOYEES|13021543',
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|13028864'
+]
+[Enrichment] undoMap sizes: [
+  'APPUSER|EMPLOYEES|13021475 → 1 undo(s)',
+  'APPUSER|EMPLOYEES|13021543 → 1 undo(s)',
+  'DBGUARD_AUDIT|DBGUARD_SESSION_IPS|13028864 → 5 undo(s)'
+]
+[Sanitize] WARNING: UPDATE event without SQL_UNDO — entry_id: 32344, table: STATS_TARGET$, scn: 12697653
+[Poll] Total to send: 500 (fresh: 500, buffered: 0)
+[Poll] Previous cycle still running — skipping this tick.
+[Poll] Previous cycle still running — skipping this tick.
+[Sender] Sent 500 event(s). Processor status: 200
+[Poll] Send result: SUCCESS
+[AuditFetcher] Saved last poll time: 2026-06-19T05:07:56.753Z
+[Poll] Poll time advanced to 2026-06-19T05:07:56.753Z
+
+[Poll] ── Cycle start: 2026-06-19T05:25:35.431Z ──
+[AuditFetcher] Polling for events from 2026-06-19T05:07:56.753Z to now--> 2026-06-19T05:25:35.456Z...
+[AuditFetcher] Fetched 52 event(s). Range: 2026-06-19T05:07:56.753Z → 2026-06-19T05:08:31.564Z
+[LogMiner] No UPDATE/DELETE candidates — skipping UNDO enrichment.
+[Enrichment] undoMap keys: []
+[Enrichment] Expected keys: []
+2026-06-19T10:55:38: [Poll] Total to send: 52 (fresh: 52, buffered: 0)
+2026-06-19T10:55:44: [Sender] Sent 52 event(s). Processor status: 200
+2026-06-19T10:55:44: [Poll] Send result: SUCCESS
+2026-06-19T10:55:44: [AuditFetcher] Saved last poll time: 2026-06-19T05:08:31.564Z
+2026-06-19T10:55:44: [Poll] Poll time advanced to 2026-06-19T05:08:31.564Z
+2026-06-19T10:55:45: 

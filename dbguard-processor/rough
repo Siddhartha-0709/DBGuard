@@ -1,0 +1,2 @@
+echo '{"last_entry_id": 1384}' > /opt/dbguard/last_entry_id.json
+rm -f /opt/dbguard/event_buffer.jsonl
